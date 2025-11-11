@@ -1,0 +1,2088 @@
+2025-10-16 23:04:50,775: Error running WSGI application
+2025-10-16 23:04:50,777: NameError: name 'HELLO_WORLD' is not defined
+2025-10-16 23:04:50,777:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 23, in application
+2025-10-16 23:04:50,778:     content = HELLO_WORLD
+2025-10-16 23:04:52,460: Error running WSGI application
+2025-10-16 23:04:52,460: NameError: name 'HELLO_WORLD' is not defined
+2025-10-16 23:04:52,460:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 23, in application
+2025-10-16 23:04:52,461:     content = HELLO_WORLD
+2025-10-16 23:05:27,634: Error running WSGI application
+2025-10-16 23:05:27,635: NameError: name 'HELLO_WORLD' is not defined
+2025-10-16 23:05:27,635:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 23, in application
+2025-10-16 23:05:27,635:     content = HELLO_WORLD
+2025-10-21 21:29:47,077: OSError: write error
+2025-10-21 21:35:27,491: Error running WSGI application
+2025-10-21 21:35:27,499: ModuleNotFoundError: No module named 'mysite'
+2025-10-21 21:35:27,500:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 72, in <module>
+2025-10-21 21:35:27,500:     application = get_wsgi_application()
+2025-10-21 21:35:27,500: 
+2025-10-21 21:35:27,500:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 21:35:27,500:     django.setup(set_prefix=False)
+2025-10-21 21:35:27,501:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:27,501: 
+2025-10-21 21:35:27,501:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 21:35:27,501:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 21:35:27,501:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:27,501: 
+2025-10-21 21:35:27,502:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 21:35:27,502:     self._setup(name)
+2025-10-21 21:35:27,502:     ~~~~~~~~~~~^^^^^^
+2025-10-21 21:35:27,502: 
+2025-10-21 21:35:27,502:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 21:35:27,502:     self._wrapped = Settings(settings_module)
+2025-10-21 21:35:27,503:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:27,503: 
+2025-10-21 21:35:27,503:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 21:35:27,503:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 21:35:27,503: ***************************************************
+2025-10-21 21:35:27,504: If you're seeing an import error and don't know why,
+2025-10-21 21:35:27,504: we have a dedicated help page to help you debug: 
+2025-10-21 21:35:27,504: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:35:27,504: ***************************************************
+2025-10-21 21:35:41,184: Error running WSGI application
+2025-10-21 21:35:41,187: ModuleNotFoundError: No module named 'mysite'
+2025-10-21 21:35:41,187:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 72, in <module>
+2025-10-21 21:35:41,187:     application = get_wsgi_application()
+2025-10-21 21:35:41,188: 
+2025-10-21 21:35:41,188:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 21:35:41,188:     django.setup(set_prefix=False)
+2025-10-21 21:35:41,188:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:41,188: 
+2025-10-21 21:35:41,188:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 21:35:41,188:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 21:35:41,189:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:41,189: 
+2025-10-21 21:35:41,189:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 21:35:41,189:     self._setup(name)
+2025-10-21 21:35:41,189:     ~~~~~~~~~~~^^^^^^
+2025-10-21 21:35:41,189: 
+2025-10-21 21:35:41,189:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 21:35:41,189:     self._wrapped = Settings(settings_module)
+2025-10-21 21:35:41,190:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:41,190: 
+2025-10-21 21:35:41,190:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 21:35:41,190:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 21:35:41,190: ***************************************************
+2025-10-21 21:35:41,190: If you're seeing an import error and don't know why,
+2025-10-21 21:35:41,190: we have a dedicated help page to help you debug: 
+2025-10-21 21:35:41,190: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:35:41,191: ***************************************************
+2025-10-21 21:35:47,487: Error running WSGI application
+2025-10-21 21:35:47,488: ModuleNotFoundError: No module named 'mysite'
+2025-10-21 21:35:47,488:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 72, in <module>
+2025-10-21 21:35:47,488:     application = get_wsgi_application()
+2025-10-21 21:35:47,489: 
+2025-10-21 21:35:47,489:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 21:35:47,489:     django.setup(set_prefix=False)
+2025-10-21 21:35:47,489:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:47,489: 
+2025-10-21 21:35:47,489:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 21:35:47,489:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 21:35:47,489:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:47,489: 
+2025-10-21 21:35:47,489:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 21:35:47,489:     self._setup(name)
+2025-10-21 21:35:47,490:     ~~~~~~~~~~~^^^^^^
+2025-10-21 21:35:47,490: 
+2025-10-21 21:35:47,490:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 21:35:47,490:     self._wrapped = Settings(settings_module)
+2025-10-21 21:35:47,490:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 21:35:47,490: 
+2025-10-21 21:35:47,490:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 21:35:47,490:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 21:35:47,490: ***************************************************
+2025-10-21 21:35:47,491: If you're seeing an import error and don't know why,
+2025-10-21 21:35:47,491: we have a dedicated help page to help you debug: 
+2025-10-21 21:35:47,491: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:35:47,491: ***************************************************
+2025-10-21 21:38:42,353: Error running WSGI application
+2025-10-21 21:38:42,363: ModuleNotFoundError: No module named 'mysite'
+2025-10-21 21:38:42,364:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 72, in <module>
+2025-10-21 21:38:42,364:     application = get_wsgi_application()
+2025-10-21 21:38:42,364: 
+2025-10-21 21:38:42,364:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 21:38:42,365:     django.setup(set_prefix=False)
+2025-10-21 21:38:42,365:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 21:38:42,365: 
+2025-10-21 21:38:42,366:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 21:38:42,366:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 21:38:42,367:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 21:38:42,367: 
+2025-10-21 21:38:42,367:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 21:38:42,368:     self._setup(name)
+2025-10-21 21:38:42,368:     ~~~~~~~~~~~^^^^^^
+2025-10-21 21:38:42,368: 
+2025-10-21 21:38:42,369:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 21:38:42,369:     self._wrapped = Settings(settings_module)
+2025-10-21 21:38:42,369:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 21:38:42,369: 
+2025-10-21 21:38:42,369:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 21:38:42,369:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 21:38:42,370: ***************************************************
+2025-10-21 21:38:42,370: If you're seeing an import error and don't know why,
+2025-10-21 21:38:42,370: we have a dedicated help page to help you debug: 
+2025-10-21 21:38:42,371: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:38:42,371: ***************************************************
+2025-10-21 21:38:51,669: Error running WSGI application
+2025-10-21 21:38:51,677: ModuleNotFoundError: No module named 'bookDelivery.settings'
+2025-10-21 21:38:51,678:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 73, in <module>
+2025-10-21 21:38:51,678:     application = get_wsgi_application()
+2025-10-21 21:38:51,678: 
+2025-10-21 21:38:51,678:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 21:38:51,678:     django.setup(set_prefix=False)
+2025-10-21 21:38:51,678:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 21:38:51,679: 
+2025-10-21 21:38:51,679:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 21:38:51,679:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 21:38:51,679:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 21:38:51,679: 
+2025-10-21 21:38:51,679:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 21:38:51,679:     self._setup(name)
+2025-10-21 21:38:51,679:     ~~~~~~~~~~~^^^^^^
+2025-10-21 21:38:51,679: 
+2025-10-21 21:38:51,679:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 21:38:51,680:     self._wrapped = Settings(settings_module)
+2025-10-21 21:38:51,680:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 21:38:51,680: 
+2025-10-21 21:38:51,680:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 21:38:51,680:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 21:38:51,680: ***************************************************
+2025-10-21 21:38:51,681: If you're seeing an import error and don't know why,
+2025-10-21 21:38:51,681: we have a dedicated help page to help you debug: 
+2025-10-21 21:38:51,681: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:38:51,681: ***************************************************
+2025-10-21 21:40:29,292: Error running WSGI application
+2025-10-21 21:40:29,301: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:40:29,301:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 71, in <module>
+2025-10-21 21:40:29,301:     application = get_wsgi_application()
+2025-10-21 21:40:29,301: 
+2025-10-21 21:40:29,302:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:40:29,302:     return WSGIHandler()
+2025-10-21 21:40:29,302: 
+2025-10-21 21:40:29,302:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:40:29,302:     self.load_middleware()
+2025-10-21 21:40:29,302:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:40:29,302: 
+2025-10-21 21:40:29,302:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:40:29,303:     middleware = import_string(middleware_path)
+2025-10-21 21:40:29,303: 
+2025-10-21 21:40:29,303:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:40:29,303:     return cached_import(module_path, class_name)
+2025-10-21 21:40:29,303: 
+2025-10-21 21:40:29,303:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:40:29,303:     module = import_module(module_path)
+2025-10-21 21:40:29,303: ***************************************************
+2025-10-21 21:40:29,303: If you're seeing an import error and don't know why,
+2025-10-21 21:40:29,304: we have a dedicated help page to help you debug: 
+2025-10-21 21:40:29,304: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:40:29,304: ***************************************************
+2025-10-21 21:40:32,000: Error running WSGI application
+2025-10-21 21:40:32,003: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:40:32,003:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 71, in <module>
+2025-10-21 21:40:32,003:     application = get_wsgi_application()
+2025-10-21 21:40:32,003: 
+2025-10-21 21:40:32,004:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:40:32,004:     return WSGIHandler()
+2025-10-21 21:40:32,004: 
+2025-10-21 21:40:32,004:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:40:32,004:     self.load_middleware()
+2025-10-21 21:40:32,004:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:40:32,005: 
+2025-10-21 21:40:32,005:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:40:32,005:     middleware = import_string(middleware_path)
+2025-10-21 21:40:32,005: 
+2025-10-21 21:40:32,005:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:40:32,005:     return cached_import(module_path, class_name)
+2025-10-21 21:40:32,005: 
+2025-10-21 21:40:32,006:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:40:32,006:     module = import_module(module_path)
+2025-10-21 21:40:32,006: ***************************************************
+2025-10-21 21:40:32,006: If you're seeing an import error and don't know why,
+2025-10-21 21:40:32,006: we have a dedicated help page to help you debug: 
+2025-10-21 21:40:32,006: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:40:32,006: ***************************************************
+2025-10-21 21:48:19,381: Error running WSGI application
+2025-10-21 21:48:19,402: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:48:19,403:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 69, in <module>
+2025-10-21 21:48:19,403:     ## The "/home/BlackRosesS2" below specifies your home
+2025-10-21 21:48:19,407: 
+2025-10-21 21:48:19,407:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:48:19,408:     return WSGIHandler()
+2025-10-21 21:48:19,408: 
+2025-10-21 21:48:19,408:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:48:19,408:     self.load_middleware()
+2025-10-21 21:48:19,408:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:48:19,409: 
+2025-10-21 21:48:19,409:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:48:19,409:     middleware = import_string(middleware_path)
+2025-10-21 21:48:19,409: 
+2025-10-21 21:48:19,409:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:48:19,410:     return cached_import(module_path, class_name)
+2025-10-21 21:48:19,410: 
+2025-10-21 21:48:19,410:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:48:19,410:     module = import_module(module_path)
+2025-10-21 21:48:19,414: ***************************************************
+2025-10-21 21:48:19,414: If you're seeing an import error and don't know why,
+2025-10-21 21:48:19,414: we have a dedicated help page to help you debug: 
+2025-10-21 21:48:19,414: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:48:19,414: ***************************************************
+2025-10-21 21:48:33,066: Error running WSGI application
+2025-10-21 21:48:33,073: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:48:33,073:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 55, in <module>
+2025-10-21 21:48:33,073:     application = get_wsgi_application()
+2025-10-21 21:48:33,073: 
+2025-10-21 21:48:33,074:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:48:33,074:     return WSGIHandler()
+2025-10-21 21:48:33,074: 
+2025-10-21 21:48:33,074:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:48:33,074:     self.load_middleware()
+2025-10-21 21:48:33,074:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:48:33,074: 
+2025-10-21 21:48:33,074:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:48:33,074:     middleware = import_string(middleware_path)
+2025-10-21 21:48:33,074: 
+2025-10-21 21:48:33,075:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:48:33,075:     return cached_import(module_path, class_name)
+2025-10-21 21:48:33,075: 
+2025-10-21 21:48:33,075:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:48:33,075:     module = import_module(module_path)
+2025-10-21 21:48:33,075: ***************************************************
+2025-10-21 21:48:33,075: If you're seeing an import error and don't know why,
+2025-10-21 21:48:33,075: we have a dedicated help page to help you debug: 
+2025-10-21 21:48:33,076: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:48:33,076: ***************************************************
+2025-10-21 21:48:35,074: Error running WSGI application
+2025-10-21 21:48:35,077: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:48:35,077:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 55, in <module>
+2025-10-21 21:48:35,077:     application = get_wsgi_application()
+2025-10-21 21:48:35,077: 
+2025-10-21 21:48:35,077:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:48:35,078:     return WSGIHandler()
+2025-10-21 21:48:35,078: 
+2025-10-21 21:48:35,078:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:48:35,078:     self.load_middleware()
+2025-10-21 21:48:35,078:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:48:35,079: 
+2025-10-21 21:48:35,079:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:48:35,079:     middleware = import_string(middleware_path)
+2025-10-21 21:48:35,079: 
+2025-10-21 21:48:35,079:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:48:35,079:     return cached_import(module_path, class_name)
+2025-10-21 21:48:35,080: 
+2025-10-21 21:48:35,080:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:48:35,080:     module = import_module(module_path)
+2025-10-21 21:48:35,080: ***************************************************
+2025-10-21 21:48:35,080: If you're seeing an import error and don't know why,
+2025-10-21 21:48:35,081: we have a dedicated help page to help you debug: 
+2025-10-21 21:48:35,081: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:48:35,081: ***************************************************
+2025-10-21 21:48:37,289: Error running WSGI application
+2025-10-21 21:48:37,292: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:48:37,292:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 55, in <module>
+2025-10-21 21:48:37,293:     application = get_wsgi_application()
+2025-10-21 21:48:37,293: 
+2025-10-21 21:48:37,293:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:48:37,293:     return WSGIHandler()
+2025-10-21 21:48:37,293: 
+2025-10-21 21:48:37,293:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:48:37,294:     self.load_middleware()
+2025-10-21 21:48:37,294:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:48:37,294: 
+2025-10-21 21:48:37,294:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:48:37,294:     middleware = import_string(middleware_path)
+2025-10-21 21:48:37,294: 
+2025-10-21 21:48:37,295:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:48:37,295:     return cached_import(module_path, class_name)
+2025-10-21 21:48:37,295: 
+2025-10-21 21:48:37,295:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:48:37,295:     module = import_module(module_path)
+2025-10-21 21:48:37,295: ***************************************************
+2025-10-21 21:48:37,295: If you're seeing an import error and don't know why,
+2025-10-21 21:48:37,295: we have a dedicated help page to help you debug: 
+2025-10-21 21:48:37,295: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:48:37,296: ***************************************************
+2025-10-21 21:53:58,846: Error running WSGI application
+2025-10-21 21:53:58,854: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:53:58,854:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 55, in <module>
+2025-10-21 21:53:58,855:     application = get_wsgi_application()
+2025-10-21 21:53:58,855: 
+2025-10-21 21:53:58,855:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:53:58,855:     return WSGIHandler()
+2025-10-21 21:53:58,855: 
+2025-10-21 21:53:58,856:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:53:58,856:     self.load_middleware()
+2025-10-21 21:53:58,856:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:53:58,856: 
+2025-10-21 21:53:58,857:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:53:58,857:     middleware = import_string(middleware_path)
+2025-10-21 21:53:58,857: 
+2025-10-21 21:53:58,857:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:53:58,858:     return cached_import(module_path, class_name)
+2025-10-21 21:53:58,858: 
+2025-10-21 21:53:58,858:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:53:58,858:     module = import_module(module_path)
+2025-10-21 21:53:58,858: ***************************************************
+2025-10-21 21:53:58,858: If you're seeing an import error and don't know why,
+2025-10-21 21:53:58,859: we have a dedicated help page to help you debug: 
+2025-10-21 21:53:58,859: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:53:58,859: ***************************************************
+2025-10-21 21:54:34,747: Error running WSGI application
+2025-10-21 21:54:34,750: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:54:34,750:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 55, in <module>
+2025-10-21 21:54:34,750:     application = get_wsgi_application()
+2025-10-21 21:54:34,750: 
+2025-10-21 21:54:34,750:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:54:34,751:     return WSGIHandler()
+2025-10-21 21:54:34,751: 
+2025-10-21 21:54:34,751:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:54:34,751:     self.load_middleware()
+2025-10-21 21:54:34,751:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:54:34,751: 
+2025-10-21 21:54:34,752:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:54:34,752:     middleware = import_string(middleware_path)
+2025-10-21 21:54:34,752: 
+2025-10-21 21:54:34,752:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:54:34,752:     return cached_import(module_path, class_name)
+2025-10-21 21:54:34,752: 
+2025-10-21 21:54:34,752:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:54:34,753:     module = import_module(module_path)
+2025-10-21 21:54:34,753: ***************************************************
+2025-10-21 21:54:34,753: If you're seeing an import error and don't know why,
+2025-10-21 21:54:34,753: we have a dedicated help page to help you debug: 
+2025-10-21 21:54:34,753: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:54:34,753: ***************************************************
+2025-10-21 21:54:43,237: Error running WSGI application
+2025-10-21 21:54:43,239: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 21:54:43,239:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 55, in <module>
+2025-10-21 21:54:43,239:     application = get_wsgi_application()
+2025-10-21 21:54:43,239: 
+2025-10-21 21:54:43,239:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 21:54:43,240:     return WSGIHandler()
+2025-10-21 21:54:43,240: 
+2025-10-21 21:54:43,240:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 21:54:43,240:     self.load_middleware()
+2025-10-21 21:54:43,240:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 21:54:43,240: 
+2025-10-21 21:54:43,240:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 21:54:43,240:     middleware = import_string(middleware_path)
+2025-10-21 21:54:43,240: 
+2025-10-21 21:54:43,241:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 21:54:43,241:     return cached_import(module_path, class_name)
+2025-10-21 21:54:43,241: 
+2025-10-21 21:54:43,241:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 21:54:43,241:     module = import_module(module_path)
+2025-10-21 21:54:43,241: ***************************************************
+2025-10-21 21:54:43,241: If you're seeing an import error and don't know why,
+2025-10-21 21:54:43,241: we have a dedicated help page to help you debug: 
+2025-10-21 21:54:43,241: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 21:54:43,242: ***************************************************
+2025-10-21 22:04:41,816: Error running WSGI application
+2025-10-21 22:04:41,825: ModuleNotFoundError: No module named 'bookDelivery.settings'
+2025-10-21 22:04:41,826:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 57, in <module>
+2025-10-21 22:04:41,826:     application = get_wsgi_application()
+2025-10-21 22:04:41,826: 
+2025-10-21 22:04:41,827:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:04:41,827:     django.setup(set_prefix=False)
+2025-10-21 22:04:41,827:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:41,827: 
+2025-10-21 22:04:41,827:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 22:04:41,828:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 22:04:41,828:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:41,828: 
+2025-10-21 22:04:41,828:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 22:04:41,828:     self._setup(name)
+2025-10-21 22:04:41,828:     ~~~~~~~~~~~^^^^^^
+2025-10-21 22:04:41,829: 
+2025-10-21 22:04:41,829:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 22:04:41,829:     self._wrapped = Settings(settings_module)
+2025-10-21 22:04:41,829:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:41,829: 
+2025-10-21 22:04:41,829:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 22:04:41,829:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 22:04:41,830: ***************************************************
+2025-10-21 22:04:41,830: If you're seeing an import error and don't know why,
+2025-10-21 22:04:41,830: we have a dedicated help page to help you debug: 
+2025-10-21 22:04:41,831: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:04:41,831: ***************************************************
+2025-10-21 22:04:46,731: Error running WSGI application
+2025-10-21 22:04:46,738: ModuleNotFoundError: No module named 'bookDelivery.settings'
+2025-10-21 22:04:46,738:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 57, in <module>
+2025-10-21 22:04:46,738:     application = get_wsgi_application()
+2025-10-21 22:04:46,738: 
+2025-10-21 22:04:46,738:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:04:46,739:     django.setup(set_prefix=False)
+2025-10-21 22:04:46,739:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:46,739: 
+2025-10-21 22:04:46,739:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 22:04:46,739:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 22:04:46,739:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:46,739: 
+2025-10-21 22:04:46,740:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 22:04:46,740:     self._setup(name)
+2025-10-21 22:04:46,740:     ~~~~~~~~~~~^^^^^^
+2025-10-21 22:04:46,740: 
+2025-10-21 22:04:46,740:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 22:04:46,740:     self._wrapped = Settings(settings_module)
+2025-10-21 22:04:46,740:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:46,740: 
+2025-10-21 22:04:46,741:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 22:04:46,741:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 22:04:46,741: ***************************************************
+2025-10-21 22:04:46,741: If you're seeing an import error and don't know why,
+2025-10-21 22:04:46,741: we have a dedicated help page to help you debug: 
+2025-10-21 22:04:46,742: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:04:46,742: ***************************************************
+2025-10-21 22:04:48,382: Error running WSGI application
+2025-10-21 22:04:48,383: ModuleNotFoundError: No module named 'bookDelivery.settings'
+2025-10-21 22:04:48,384:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 57, in <module>
+2025-10-21 22:04:48,384:     application = get_wsgi_application()
+2025-10-21 22:04:48,384: 
+2025-10-21 22:04:48,384:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:04:48,384:     django.setup(set_prefix=False)
+2025-10-21 22:04:48,384:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:48,385: 
+2025-10-21 22:04:48,385:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 22:04:48,385:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 22:04:48,385:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:48,385: 
+2025-10-21 22:04:48,385:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 22:04:48,385:     self._setup(name)
+2025-10-21 22:04:48,385:     ~~~~~~~~~~~^^^^^^
+2025-10-21 22:04:48,385: 
+2025-10-21 22:04:48,386:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 22:04:48,386:     self._wrapped = Settings(settings_module)
+2025-10-21 22:04:48,386:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:48,386: 
+2025-10-21 22:04:48,386:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 22:04:48,386:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 22:04:48,386: ***************************************************
+2025-10-21 22:04:48,386: If you're seeing an import error and don't know why,
+2025-10-21 22:04:48,387: we have a dedicated help page to help you debug: 
+2025-10-21 22:04:48,387: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:04:48,387: ***************************************************
+2025-10-21 22:04:52,533: Error running WSGI application
+2025-10-21 22:04:52,535: ModuleNotFoundError: No module named 'bookDelivery.settings'
+2025-10-21 22:04:52,535:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 57, in <module>
+2025-10-21 22:04:52,535:     application = get_wsgi_application()
+2025-10-21 22:04:52,536: 
+2025-10-21 22:04:52,536:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:04:52,536:     django.setup(set_prefix=False)
+2025-10-21 22:04:52,536:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:52,536: 
+2025-10-21 22:04:52,537:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-21 22:04:52,537:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-21 22:04:52,537:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:52,537: 
+2025-10-21 22:04:52,537:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-21 22:04:52,537:     self._setup(name)
+2025-10-21 22:04:52,538:     ~~~~~~~~~~~^^^^^^
+2025-10-21 22:04:52,538: 
+2025-10-21 22:04:52,538:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-21 22:04:52,538:     self._wrapped = Settings(settings_module)
+2025-10-21 22:04:52,538:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-21 22:04:52,538: 
+2025-10-21 22:04:52,539:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-21 22:04:52,539:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-21 22:04:52,539: ***************************************************
+2025-10-21 22:04:52,539: If you're seeing an import error and don't know why,
+2025-10-21 22:04:52,539: we have a dedicated help page to help you debug: 
+2025-10-21 22:04:52,539: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:04:52,540: ***************************************************
+2025-10-21 22:05:51,411: Error running WSGI application
+2025-10-21 22:05:51,419: ModuleNotFoundError: No module named 'whitenoise.middleware.WhiteNoiseMiddleware'; 'whitenoise.middleware' is not a package
+2025-10-21 22:05:51,419:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:05:51,419:     application = get_wsgi_application()
+2025-10-21 22:05:51,419: 
+2025-10-21 22:05:51,419:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/wsgi.py", line 13, in get_wsgi_application
+2025-10-21 22:05:51,419:     return WSGIHandler()
+2025-10-21 22:05:51,420: 
+2025-10-21 22:05:51,420:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/wsgi.py", line 118, in __init__
+2025-10-21 22:05:51,420:     self.load_middleware()
+2025-10-21 22:05:51,420:     ~~~~~~~~~~~~~~~~~~~~^^
+2025-10-21 22:05:51,420: 
+2025-10-21 22:05:51,420:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/core/handlers/base.py", line 40, in load_middleware
+2025-10-21 22:05:51,421:     middleware = import_string(middleware_path)
+2025-10-21 22:05:51,421: 
+2025-10-21 22:05:51,421:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 30, in import_string
+2025-10-21 22:05:51,421:     return cached_import(module_path, class_name)
+2025-10-21 22:05:51,421: 
+2025-10-21 22:05:51,421:   File "/home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13/lib/python3.13/site-packages/django/utils/module_loading.py", line 15, in cached_import
+2025-10-21 22:05:51,421:     module = import_module(module_path)
+2025-10-21 22:05:51,422: ***************************************************
+2025-10-21 22:05:51,422: If you're seeing an import error and don't know why,
+2025-10-21 22:05:51,422: we have a dedicated help page to help you debug: 
+2025-10-21 22:05:51,422: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:05:51,422: ***************************************************
+2025-10-21 22:07:06,710: Error running WSGI application
+2025-10-21 22:07:06,722: ModuleNotFoundError: No module named 'django'
+2025-10-21 22:07:06,722:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 12, in <module>
+2025-10-21 22:07:06,723:     from django.core.wsgi import get_wsgi_application
+2025-10-21 22:07:06,723: ***************************************************
+2025-10-21 22:07:06,723: If you're seeing an import error and don't know why,
+2025-10-21 22:07:06,723: we have a dedicated help page to help you debug: 
+2025-10-21 22:07:06,723: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:07:06,723: ***************************************************
+2025-10-21 22:07:10,979: Error running WSGI application
+2025-10-21 22:07:10,980: ModuleNotFoundError: No module named 'django'
+2025-10-21 22:07:10,980:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 12, in <module>
+2025-10-21 22:07:10,981:     from django.core.wsgi import get_wsgi_application
+2025-10-21 22:07:10,981: ***************************************************
+2025-10-21 22:07:10,981: If you're seeing an import error and don't know why,
+2025-10-21 22:07:10,981: we have a dedicated help page to help you debug: 
+2025-10-21 22:07:10,981: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:07:10,981: ***************************************************
+2025-10-21 22:12:07,996: Error running WSGI application
+2025-10-21 22:12:08,012: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:12:08,012:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:12:08,012:     application = get_wsgi_application()
+2025-10-21 22:12:08,012: 
+2025-10-21 22:12:08,013:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:12:08,013:     django.setup(set_prefix=False)
+2025-10-21 22:12:08,016:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:12:08,016: 
+2025-10-21 22:12:08,016:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:12:08,016:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:12:08,016:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:12:08,017: 
+2025-10-21 22:12:08,017:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:12:08,017:     app_config = AppConfig.create(entry)
+2025-10-21 22:12:08,017: 
+2025-10-21 22:12:08,017:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:12:08,018:     import_module(entry)
+2025-10-21 22:12:08,018:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:12:08,018: ***************************************************
+2025-10-21 22:12:08,018: If you're seeing an import error and don't know why,
+2025-10-21 22:12:08,018: we have a dedicated help page to help you debug: 
+2025-10-21 22:12:08,018: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:12:08,019: ***************************************************
+2025-10-21 22:12:24,317: Error running WSGI application
+2025-10-21 22:12:24,320: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:12:24,320:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:12:24,320:     application = get_wsgi_application()
+2025-10-21 22:12:24,320: 
+2025-10-21 22:12:24,320:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:12:24,321:     django.setup(set_prefix=False)
+2025-10-21 22:12:24,321:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:12:24,321: 
+2025-10-21 22:12:24,321:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:12:24,321:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:12:24,321:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:12:24,321: 
+2025-10-21 22:12:24,322:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:12:24,322:     app_config = AppConfig.create(entry)
+2025-10-21 22:12:24,322: 
+2025-10-21 22:12:24,322:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:12:24,322:     import_module(entry)
+2025-10-21 22:12:24,322:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:12:24,323: ***************************************************
+2025-10-21 22:12:24,323: If you're seeing an import error and don't know why,
+2025-10-21 22:12:24,323: we have a dedicated help page to help you debug: 
+2025-10-21 22:12:24,323: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:12:24,323: ***************************************************
+2025-10-21 22:12:28,595: Error running WSGI application
+2025-10-21 22:12:28,598: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:12:28,598:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:12:28,598:     application = get_wsgi_application()
+2025-10-21 22:12:28,598: 
+2025-10-21 22:12:28,606:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:12:28,606:     django.setup(set_prefix=False)
+2025-10-21 22:12:28,606:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:12:28,607: 
+2025-10-21 22:12:28,607:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:12:28,607:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:12:28,607:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:12:28,607: 
+2025-10-21 22:12:28,607:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:12:28,608:     app_config = AppConfig.create(entry)
+2025-10-21 22:12:28,608: 
+2025-10-21 22:12:28,608:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:12:28,608:     import_module(entry)
+2025-10-21 22:12:28,615:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:12:28,615: ***************************************************
+2025-10-21 22:12:28,615: If you're seeing an import error and don't know why,
+2025-10-21 22:12:28,616: we have a dedicated help page to help you debug: 
+2025-10-21 22:12:28,616: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:12:28,616: ***************************************************
+2025-10-21 22:13:31,230: Error running WSGI application
+2025-10-21 22:13:31,236: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:13:31,236:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:13:31,236:     application = get_wsgi_application()
+2025-10-21 22:13:31,236: 
+2025-10-21 22:13:31,236:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:13:31,236:     django.setup(set_prefix=False)
+2025-10-21 22:13:31,236:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:13:31,237: 
+2025-10-21 22:13:31,237:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:13:31,237:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:13:31,237:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:13:31,237: 
+2025-10-21 22:13:31,237:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:13:31,237:     app_config = AppConfig.create(entry)
+2025-10-21 22:13:31,237: 
+2025-10-21 22:13:31,238:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:13:31,238:     import_module(entry)
+2025-10-21 22:13:31,238:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:13:31,238: ***************************************************
+2025-10-21 22:13:31,238: If you're seeing an import error and don't know why,
+2025-10-21 22:13:31,238: we have a dedicated help page to help you debug: 
+2025-10-21 22:13:31,238: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:13:31,238: ***************************************************
+2025-10-21 22:13:51,560: Error running WSGI application
+2025-10-21 22:13:51,563: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:13:51,563:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:13:51,565:     application = get_wsgi_application()
+2025-10-21 22:13:51,565: 
+2025-10-21 22:13:51,565:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:13:51,565:     django.setup(set_prefix=False)
+2025-10-21 22:13:51,566:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:13:51,566: 
+2025-10-21 22:13:51,566:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:13:51,566:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:13:51,566:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:13:51,567: 
+2025-10-21 22:13:51,567:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:13:51,567:     app_config = AppConfig.create(entry)
+2025-10-21 22:13:51,567: 
+2025-10-21 22:13:51,568:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:13:51,568:     import_module(entry)
+2025-10-21 22:13:51,568:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:13:51,568: ***************************************************
+2025-10-21 22:13:51,568: If you're seeing an import error and don't know why,
+2025-10-21 22:13:51,569: we have a dedicated help page to help you debug: 
+2025-10-21 22:13:51,569: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:13:51,569: ***************************************************
+2025-10-21 22:16:09,218: Error running WSGI application
+2025-10-21 22:16:09,226: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:16:09,227:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:16:09,227:     application = get_wsgi_application()
+2025-10-21 22:16:09,227: 
+2025-10-21 22:16:09,227:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:16:09,228:     django.setup(set_prefix=False)
+2025-10-21 22:16:09,228:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:16:09,228: 
+2025-10-21 22:16:09,228:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:16:09,228:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:16:09,229:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:16:09,229: 
+2025-10-21 22:16:09,229:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:16:09,229:     app_config = AppConfig.create(entry)
+2025-10-21 22:16:09,229: 
+2025-10-21 22:16:09,230:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:16:09,230:     import_module(entry)
+2025-10-21 22:16:09,230:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:16:09,231: ***************************************************
+2025-10-21 22:16:09,231: If you're seeing an import error and don't know why,
+2025-10-21 22:16:09,231: we have a dedicated help page to help you debug: 
+2025-10-21 22:16:09,231: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:16:09,231: ***************************************************
+2025-10-21 22:16:30,200: Error running WSGI application
+2025-10-21 22:16:30,205: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:16:30,206:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:16:30,206:     application = get_wsgi_application()
+2025-10-21 22:16:30,206: 
+2025-10-21 22:16:30,209:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:16:30,209:     django.setup(set_prefix=False)
+2025-10-21 22:16:30,210:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:16:30,210: 
+2025-10-21 22:16:30,210:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:16:30,211:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:16:30,211:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:16:30,211: 
+2025-10-21 22:16:30,211:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:16:30,211:     app_config = AppConfig.create(entry)
+2025-10-21 22:16:30,211: 
+2025-10-21 22:16:30,212:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:16:30,212:     import_module(entry)
+2025-10-21 22:16:30,212:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:16:30,212: ***************************************************
+2025-10-21 22:16:30,212: If you're seeing an import error and don't know why,
+2025-10-21 22:16:30,212: we have a dedicated help page to help you debug: 
+2025-10-21 22:16:30,213: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:16:30,213: ***************************************************
+2025-10-21 22:22:10,240: Error running WSGI application
+2025-10-21 22:22:10,250: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:22:10,250:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:22:10,250:     application = get_wsgi_application()
+2025-10-21 22:22:10,250: 
+2025-10-21 22:22:10,251:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:22:10,251:     django.setup(set_prefix=False)
+2025-10-21 22:22:10,251:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:22:10,251: 
+2025-10-21 22:22:10,251:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:22:10,252:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:22:10,252:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:22:10,252: 
+2025-10-21 22:22:10,252:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:22:10,252:     app_config = AppConfig.create(entry)
+2025-10-21 22:22:10,252: 
+2025-10-21 22:22:10,253:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:22:10,253:     import_module(entry)
+2025-10-21 22:22:10,253:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:22:10,254: ***************************************************
+2025-10-21 22:22:10,254: If you're seeing an import error and don't know why,
+2025-10-21 22:22:10,254: we have a dedicated help page to help you debug: 
+2025-10-21 22:22:10,254: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:22:10,255: ***************************************************
+2025-10-21 22:22:52,232: Error running WSGI application
+2025-10-21 22:22:52,235: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:22:52,235:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:22:52,235:     application = get_wsgi_application()
+2025-10-21 22:22:52,236: 
+2025-10-21 22:22:52,236:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:22:52,236:     django.setup(set_prefix=False)
+2025-10-21 22:22:52,236:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:22:52,236: 
+2025-10-21 22:22:52,236:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:22:52,237:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:22:52,237:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:22:52,237: 
+2025-10-21 22:22:52,237:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:22:52,237:     app_config = AppConfig.create(entry)
+2025-10-21 22:22:52,238: 
+2025-10-21 22:22:52,238:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:22:52,238:     import_module(entry)
+2025-10-21 22:22:52,238:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:22:52,238: ***************************************************
+2025-10-21 22:22:52,238: If you're seeing an import error and don't know why,
+2025-10-21 22:22:52,239: we have a dedicated help page to help you debug: 
+2025-10-21 22:22:52,239: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:22:52,239: ***************************************************
+2025-10-21 22:22:59,224: Error running WSGI application
+2025-10-21 22:22:59,226: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:22:59,226:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:22:59,226:     application = get_wsgi_application()
+2025-10-21 22:22:59,226: 
+2025-10-21 22:22:59,226:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:22:59,227:     django.setup(set_prefix=False)
+2025-10-21 22:22:59,227:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:22:59,227: 
+2025-10-21 22:22:59,227:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:22:59,227:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:22:59,228:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:22:59,228: 
+2025-10-21 22:22:59,228:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:22:59,228:     app_config = AppConfig.create(entry)
+2025-10-21 22:22:59,228: 
+2025-10-21 22:22:59,228:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:22:59,228:     import_module(entry)
+2025-10-21 22:22:59,229:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:22:59,229: ***************************************************
+2025-10-21 22:22:59,229: If you're seeing an import error and don't know why,
+2025-10-21 22:22:59,229: we have a dedicated help page to help you debug: 
+2025-10-21 22:22:59,229: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:22:59,229: ***************************************************
+2025-10-21 22:23:00,156: Error running WSGI application
+2025-10-21 22:23:00,158: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:23:00,158:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:23:00,158:     application = get_wsgi_application()
+2025-10-21 22:23:00,158: 
+2025-10-21 22:23:00,158:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:23:00,159:     django.setup(set_prefix=False)
+2025-10-21 22:23:00,159:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:23:00,159: 
+2025-10-21 22:23:00,159:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:23:00,159:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:23:00,159:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:23:00,159: 
+2025-10-21 22:23:00,159:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:23:00,159:     app_config = AppConfig.create(entry)
+2025-10-21 22:23:00,160: 
+2025-10-21 22:23:00,160:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:23:00,160:     import_module(entry)
+2025-10-21 22:23:00,160:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:23:00,160: ***************************************************
+2025-10-21 22:23:00,160: If you're seeing an import error and don't know why,
+2025-10-21 22:23:00,160: we have a dedicated help page to help you debug: 
+2025-10-21 22:23:00,161: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:23:00,161: ***************************************************
+2025-10-21 22:24:14,846: Error running WSGI application
+2025-10-21 22:24:14,853: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 22:24:14,853:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 22:24:14,853:     application = get_wsgi_application()
+2025-10-21 22:24:14,853: 
+2025-10-21 22:24:14,853:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 22:24:14,854:     django.setup(set_prefix=False)
+2025-10-21 22:24:14,854:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 22:24:14,854: 
+2025-10-21 22:24:14,854:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 22:24:14,855:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 22:24:14,855:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 22:24:14,855: 
+2025-10-21 22:24:14,855:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 22:24:14,855:     app_config = AppConfig.create(entry)
+2025-10-21 22:24:14,855: 
+2025-10-21 22:24:14,856:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 22:24:14,856:     import_module(entry)
+2025-10-21 22:24:14,856:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 22:24:14,856: ***************************************************
+2025-10-21 22:24:14,856: If you're seeing an import error and don't know why,
+2025-10-21 22:24:14,857: we have a dedicated help page to help you debug: 
+2025-10-21 22:24:14,857: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 22:24:14,857: ***************************************************
+2025-10-21 23:14:57,066: Error running WSGI application
+2025-10-21 23:14:57,082: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-21 23:14:57,082:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-21 23:14:57,083:     application = get_wsgi_application()
+2025-10-21 23:14:57,083: 
+2025-10-21 23:14:57,083:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-21 23:14:57,083:     django.setup(set_prefix=False)
+2025-10-21 23:14:57,083:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-21 23:14:57,083: 
+2025-10-21 23:14:57,083:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-21 23:14:57,084:     apps.populate(settings.INSTALLED_APPS)
+2025-10-21 23:14:57,084:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-21 23:14:57,084: 
+2025-10-21 23:14:57,084:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-21 23:14:57,084:     app_config = AppConfig.create(entry)
+2025-10-21 23:14:57,094: 
+2025-10-21 23:14:57,094:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-21 23:14:57,094:     import_module(entry)
+2025-10-21 23:14:57,094:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-21 23:14:57,094: ***************************************************
+2025-10-21 23:14:57,095: If you're seeing an import error and don't know why,
+2025-10-21 23:14:57,095: we have a dedicated help page to help you debug: 
+2025-10-21 23:14:57,095: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-21 23:14:57,095: ***************************************************
+2025-10-22 13:32:45,328: Error running WSGI application
+2025-10-22 13:32:45,397: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-22 13:32:45,398:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-22 13:32:45,398:     application = get_wsgi_application()
+2025-10-22 13:32:45,398: 
+2025-10-22 13:32:45,399:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-22 13:32:45,399:     django.setup(set_prefix=False)
+2025-10-22 13:32:45,400:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-22 13:32:45,400: 
+2025-10-22 13:32:45,400:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-22 13:32:45,400:     apps.populate(settings.INSTALLED_APPS)
+2025-10-22 13:32:45,401:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-22 13:32:45,401: 
+2025-10-22 13:32:45,402:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-22 13:32:45,402:     app_config = AppConfig.create(entry)
+2025-10-22 13:32:45,403: 
+2025-10-22 13:32:45,403:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-22 13:32:45,403:     import_module(entry)
+2025-10-22 13:32:45,403:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-22 13:32:45,404: ***************************************************
+2025-10-22 13:32:45,404: If you're seeing an import error and don't know why,
+2025-10-22 13:32:45,405: we have a dedicated help page to help you debug: 
+2025-10-22 13:32:45,405: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-22 13:32:45,405: ***************************************************
+2025-10-23 16:11:57,438: Error running WSGI application
+2025-10-23 16:11:57,538: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-23 16:11:57,538:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:11:57,539:     application = get_wsgi_application()
+2025-10-23 16:11:57,539: 
+2025-10-23 16:11:57,539:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:11:57,540:     django.setup(set_prefix=False)
+2025-10-23 16:11:57,540:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:11:57,540: 
+2025-10-23 16:11:57,541:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:11:57,541:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:11:57,542:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:11:57,542: 
+2025-10-23 16:11:57,542:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:11:57,542:     app_config = AppConfig.create(entry)
+2025-10-23 16:11:57,543: 
+2025-10-23 16:11:57,543:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:11:57,544:     import_module(entry)
+2025-10-23 16:11:57,544:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:11:57,544: ***************************************************
+2025-10-23 16:11:57,545: If you're seeing an import error and don't know why,
+2025-10-23 16:11:57,545: we have a dedicated help page to help you debug: 
+2025-10-23 16:11:57,545: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:11:57,545: ***************************************************
+2025-10-23 16:11:58,849: Error running WSGI application
+2025-10-23 16:11:58,854: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-23 16:11:58,854:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:11:58,854:     application = get_wsgi_application()
+2025-10-23 16:11:58,855: 
+2025-10-23 16:11:58,855:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:11:58,855:     django.setup(set_prefix=False)
+2025-10-23 16:11:58,855:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:11:58,855: 
+2025-10-23 16:11:58,855:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:11:58,856:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:11:58,856:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:11:58,857: 
+2025-10-23 16:11:58,857:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:11:58,860:     app_config = AppConfig.create(entry)
+2025-10-23 16:11:58,861: 
+2025-10-23 16:11:58,861:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:11:58,861:     import_module(entry)
+2025-10-23 16:11:58,861:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:11:58,861: ***************************************************
+2025-10-23 16:11:58,862: If you're seeing an import error and don't know why,
+2025-10-23 16:11:58,862: we have a dedicated help page to help you debug: 
+2025-10-23 16:11:58,862: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:11:58,862: ***************************************************
+2025-10-23 16:30:38,227: Error running WSGI application
+2025-10-23 16:30:38,232: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-23 16:30:38,233:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:30:38,233:     application = get_wsgi_application()
+2025-10-23 16:30:38,233: 
+2025-10-23 16:30:38,233:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:30:38,233:     django.setup(set_prefix=False)
+2025-10-23 16:30:38,233:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:30:38,233: 
+2025-10-23 16:30:38,234:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:30:38,234:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:30:38,234:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:30:38,234: 
+2025-10-23 16:30:38,234:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:30:38,234:     app_config = AppConfig.create(entry)
+2025-10-23 16:30:38,234: 
+2025-10-23 16:30:38,235:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:30:38,235:     import_module(entry)
+2025-10-23 16:30:38,235:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:30:38,235: ***************************************************
+2025-10-23 16:30:38,235: If you're seeing an import error and don't know why,
+2025-10-23 16:30:38,235: we have a dedicated help page to help you debug: 
+2025-10-23 16:30:38,236: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:30:38,236: ***************************************************
+2025-10-23 16:30:39,144: Error running WSGI application
+2025-10-23 16:30:39,145: ModuleNotFoundError: No module named 'django_extensions'
+2025-10-23 16:30:39,145:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:30:39,146:     application = get_wsgi_application()
+2025-10-23 16:30:39,146: 
+2025-10-23 16:30:39,146:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:30:39,146:     django.setup(set_prefix=False)
+2025-10-23 16:30:39,146:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:30:39,146: 
+2025-10-23 16:30:39,146:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:30:39,147:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:30:39,147:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:30:39,147: 
+2025-10-23 16:30:39,147:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:30:39,147:     app_config = AppConfig.create(entry)
+2025-10-23 16:30:39,147: 
+2025-10-23 16:30:39,147:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:30:39,148:     import_module(entry)
+2025-10-23 16:30:39,148:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:30:39,148: ***************************************************
+2025-10-23 16:30:39,148: If you're seeing an import error and don't know why,
+2025-10-23 16:30:39,148: we have a dedicated help page to help you debug: 
+2025-10-23 16:30:39,148: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:30:39,148: ***************************************************
+2025-10-23 16:36:49,390: Error running WSGI application
+2025-10-23 16:36:49,400: ModuleNotFoundError: No module named 'bookDelivery.settings'
+2025-10-23 16:36:49,401:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:36:49,401:     application = get_wsgi_application()
+2025-10-23 16:36:49,401: 
+2025-10-23 16:36:49,401:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:36:49,401:     django.setup(set_prefix=False)
+2025-10-23 16:36:49,402:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:36:49,402: 
+2025-10-23 16:36:49,402:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 19, in setup
+2025-10-23 16:36:49,403:     configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+2025-10-23 16:36:49,403:                       ^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:36:49,403: 
+2025-10-23 16:36:49,403:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/conf/__init__.py", line 81, in __getattr__
+2025-10-23 16:36:49,403:     self._setup(name)
+2025-10-23 16:36:49,404:     ~~~~~~~~~~~^^^^^^
+2025-10-23 16:36:49,404: 
+2025-10-23 16:36:49,404:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/conf/__init__.py", line 68, in _setup
+2025-10-23 16:36:49,404:     self._wrapped = Settings(settings_module)
+2025-10-23 16:36:49,404:                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+2025-10-23 16:36:49,405: 
+2025-10-23 16:36:49,405:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/conf/__init__.py", line 166, in __init__
+2025-10-23 16:36:49,405:     mod = importlib.import_module(self.SETTINGS_MODULE)
+2025-10-23 16:36:49,405: ***************************************************
+2025-10-23 16:36:49,405: If you're seeing an import error and don't know why,
+2025-10-23 16:36:49,406: we have a dedicated help page to help you debug: 
+2025-10-23 16:36:49,406: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:36:49,406: ***************************************************
+2025-10-23 16:39:27,105: Error running WSGI application
+2025-10-23 16:39:27,146: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:39:27,147:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:39:27,149:     application = get_wsgi_application()
+2025-10-23 16:39:27,150: 
+2025-10-23 16:39:27,150:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:39:27,150:     django.setup(set_prefix=False)
+2025-10-23 16:39:27,150:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:39:27,150: 
+2025-10-23 16:39:27,151:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:39:27,151:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:39:27,151:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:39:27,151: 
+2025-10-23 16:39:27,151:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:39:27,159:     app_config = AppConfig.create(entry)
+2025-10-23 16:39:27,160: 
+2025-10-23 16:39:27,160:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:39:27,160:     import_module(entry)
+2025-10-23 16:39:27,160:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:39:27,161: ***************************************************
+2025-10-23 16:39:27,161: If you're seeing an import error and don't know why,
+2025-10-23 16:39:27,161: we have a dedicated help page to help you debug: 
+2025-10-23 16:39:27,161: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:39:27,161: ***************************************************
+2025-10-23 16:39:28,406: Error running WSGI application
+2025-10-23 16:39:28,421: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:39:28,421:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:39:28,424:     application = get_wsgi_application()
+2025-10-23 16:39:28,425: 
+2025-10-23 16:39:28,425:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:39:28,425:     django.setup(set_prefix=False)
+2025-10-23 16:39:28,425:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:39:28,425: 
+2025-10-23 16:39:28,426:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:39:28,426:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:39:28,426:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:39:28,426: 
+2025-10-23 16:39:28,426:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:39:28,429:     app_config = AppConfig.create(entry)
+2025-10-23 16:39:28,430: 
+2025-10-23 16:39:28,432:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:39:28,432:     import_module(entry)
+2025-10-23 16:39:28,432:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:39:28,432: ***************************************************
+2025-10-23 16:39:28,436: If you're seeing an import error and don't know why,
+2025-10-23 16:39:28,436: we have a dedicated help page to help you debug: 
+2025-10-23 16:39:28,436: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:39:28,436: ***************************************************
+2025-10-23 16:46:01,023: Error running WSGI application
+2025-10-23 16:46:01,034: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:01,034:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:01,034:     application = get_wsgi_application()
+2025-10-23 16:46:01,035: 
+2025-10-23 16:46:01,035:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:01,035:     django.setup(set_prefix=False)
+2025-10-23 16:46:01,035:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:01,035: 
+2025-10-23 16:46:01,035:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:01,035:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:01,036:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:01,036: 
+2025-10-23 16:46:01,036:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:46:01,036:     app_config = AppConfig.create(entry)
+2025-10-23 16:46:01,037: 
+2025-10-23 16:46:01,037:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:46:01,037:     import_module(entry)
+2025-10-23 16:46:01,037:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:46:01,038: ***************************************************
+2025-10-23 16:46:01,038: If you're seeing an import error and don't know why,
+2025-10-23 16:46:01,038: we have a dedicated help page to help you debug: 
+2025-10-23 16:46:01,039: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:46:01,039: ***************************************************
+2025-10-23 16:46:17,671: Error running WSGI application
+2025-10-23 16:46:17,675: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:17,676:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:17,676:     application = get_wsgi_application()
+2025-10-23 16:46:17,676: 
+2025-10-23 16:46:17,677:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:17,677:     django.setup(set_prefix=False)
+2025-10-23 16:46:17,677:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:17,678: 
+2025-10-23 16:46:17,678:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:17,678:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:17,678:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:17,679: 
+2025-10-23 16:46:17,679:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:46:17,679:     app_config = AppConfig.create(entry)
+2025-10-23 16:46:17,680: 
+2025-10-23 16:46:17,680:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:46:17,680:     import_module(entry)
+2025-10-23 16:46:17,681:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:46:17,681: ***************************************************
+2025-10-23 16:46:17,681: If you're seeing an import error and don't know why,
+2025-10-23 16:46:17,682: we have a dedicated help page to help you debug: 
+2025-10-23 16:46:17,682: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:46:17,682: ***************************************************
+2025-10-23 16:46:18,942: Error running WSGI application
+2025-10-23 16:46:18,944: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:18,945:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:18,945:     application = get_wsgi_application()
+2025-10-23 16:46:18,945: 
+2025-10-23 16:46:18,945:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:18,953:     django.setup(set_prefix=False)
+2025-10-23 16:46:18,954:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:18,954: 
+2025-10-23 16:46:18,954:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:18,954:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:18,954:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:24,044: Error running WSGI application
+2025-10-23 16:46:24,047: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:24,047:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:24,047:     application = get_wsgi_application()
+2025-10-23 16:46:24,048: 
+2025-10-23 16:46:24,048:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:24,048:     django.setup(set_prefix=False)
+2025-10-23 16:46:24,048:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:24,048: 
+2025-10-23 16:46:24,048:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:24,049:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:24,049:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:24,049: 
+2025-10-23 16:46:24,049:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:46:24,050:     app_config = AppConfig.create(entry)
+2025-10-23 16:46:24,050: 
+2025-10-23 16:46:24,050:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:46:24,050:     import_module(entry)
+2025-10-23 16:46:24,050:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:46:24,051: ***************************************************
+2025-10-23 16:46:24,051: If you're seeing an import error and don't know why,
+2025-10-23 16:46:24,051: we have a dedicated help page to help you debug: 
+2025-10-23 16:46:24,051: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:46:24,051: ***************************************************
+2025-10-23 16:46:24,503: Error running WSGI application
+2025-10-23 16:46:24,507: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:24,507:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:24,508:     application = get_wsgi_application()
+2025-10-23 16:46:24,508: 
+2025-10-23 16:46:24,508:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:24,508:     django.setup(set_prefix=False)
+2025-10-23 16:46:24,509:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:24,509: 
+2025-10-23 16:46:24,509:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:24,509:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:24,510:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:24,510: 
+2025-10-23 16:46:24,510:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:46:24,510:     app_config = AppConfig.create(entry)
+2025-10-23 16:46:24,510: 
+2025-10-23 16:46:24,511:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:46:24,511:     import_module(entry)
+2025-10-23 16:46:24,511:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:46:24,511: ***************************************************
+2025-10-23 16:46:24,512: If you're seeing an import error and don't know why,
+2025-10-23 16:46:24,512: we have a dedicated help page to help you debug: 
+2025-10-23 16:46:24,512: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:46:24,512: ***************************************************
+2025-10-23 16:46:27,833: Error running WSGI application
+2025-10-23 16:46:27,835: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:27,835:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:27,836:     application = get_wsgi_application()
+2025-10-23 16:46:27,836: 
+2025-10-23 16:46:27,836:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:27,837:     django.setup(set_prefix=False)
+2025-10-23 16:46:27,837:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:27,837: 
+2025-10-23 16:46:27,837:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:27,838:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:27,838:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:27,838: 
+2025-10-23 16:46:27,838:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:46:27,839:     app_config = AppConfig.create(entry)
+2025-10-23 16:46:27,839: 
+2025-10-23 16:46:27,839:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:46:27,839:     import_module(entry)
+2025-10-23 16:46:27,839:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:46:27,839: ***************************************************
+2025-10-23 16:46:27,840: If you're seeing an import error and don't know why,
+2025-10-23 16:46:27,840: we have a dedicated help page to help you debug: 
+2025-10-23 16:46:27,840: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:46:27,840: ***************************************************
+2025-10-23 16:46:28,337: Error running WSGI application
+2025-10-23 16:46:28,347: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:46:28,347:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:46:28,347:     application = get_wsgi_application()
+2025-10-23 16:46:28,347: 
+2025-10-23 16:46:28,348:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:46:28,348:     django.setup(set_prefix=False)
+2025-10-23 16:46:28,348:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:28,348: 
+2025-10-23 16:46:28,348:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:46:28,349:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:46:28,358:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:46:28,358: 
+2025-10-23 16:46:28,358:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:46:28,358:     app_config = AppConfig.create(entry)
+2025-10-23 16:46:28,359: 
+2025-10-23 16:46:28,359:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:46:28,363:     import_module(entry)
+2025-10-23 16:46:28,364:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:46:28,364: ***************************************************
+2025-10-23 16:46:28,364: If you're seeing an import error and don't know why,
+2025-10-23 16:46:28,364: we have a dedicated help page to help you debug: 
+2025-10-23 16:46:28,364: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:46:28,365: ***************************************************
+2025-10-23 16:48:05,759: Error running WSGI application
+2025-10-23 16:48:05,770: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:48:05,770:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:48:05,770:     application = get_wsgi_application()
+2025-10-23 16:48:05,770: 
+2025-10-23 16:48:05,771:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:48:05,771:     django.setup(set_prefix=False)
+2025-10-23 16:48:05,771:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:48:05,771: 
+2025-10-23 16:48:05,771:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:48:05,776:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:48:05,776:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:48:05,776: 
+2025-10-23 16:48:05,776:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:48:05,776:     app_config = AppConfig.create(entry)
+2025-10-23 16:48:05,776: 
+2025-10-23 16:48:05,777:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:48:05,777:     import_module(entry)
+2025-10-23 16:48:05,777:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:48:05,777: ***************************************************
+2025-10-23 16:48:05,777: If you're seeing an import error and don't know why,
+2025-10-23 16:48:05,777: we have a dedicated help page to help you debug: 
+2025-10-23 16:48:05,778: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:48:05,778: ***************************************************
+2025-10-23 16:48:21,453: Error running WSGI application
+2025-10-23 16:48:21,462: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:48:21,463:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:48:21,463:     application = get_wsgi_application()
+2025-10-23 16:48:21,463: 
+2025-10-23 16:48:21,463:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:48:21,463:     django.setup(set_prefix=False)
+2025-10-23 16:48:21,463:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:48:21,464: 
+2025-10-23 16:48:21,464:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:48:21,464:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:48:21,464:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:48:21,464: 
+2025-10-23 16:48:21,464:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:48:21,465:     app_config = AppConfig.create(entry)
+2025-10-23 16:48:21,465: 
+2025-10-23 16:48:21,465:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:48:21,465:     import_module(entry)
+2025-10-23 16:48:21,465:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:48:21,465: ***************************************************
+2025-10-23 16:48:21,466: If you're seeing an import error and don't know why,
+2025-10-23 16:48:21,466: we have a dedicated help page to help you debug: 
+2025-10-23 16:48:21,466: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:48:21,466: ***************************************************
+2025-10-23 16:48:29,670: Error running WSGI application
+2025-10-23 16:48:29,681: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:48:29,681:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:48:29,681:     application = get_wsgi_application()
+2025-10-23 16:48:29,681: 
+2025-10-23 16:48:29,681:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:48:29,682:     django.setup(set_prefix=False)
+2025-10-23 16:48:29,682:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:48:29,686:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:48:29,687:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:48:29,687:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:48:29,689: 
+2025-10-23 16:48:29,692:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:48:29,692:     app_config = AppConfig.create(entry)
+2025-10-23 16:48:29,692: 
+2025-10-23 16:48:29,692:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:48:29,693:     import_module(entry)
+2025-10-23 16:48:29,693:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:48:29,693: ***************************************************
+2025-10-23 16:48:29,693: If you're seeing an import error and don't know why,
+2025-10-23 16:48:29,693: we have a dedicated help page to help you debug: 
+2025-10-23 16:48:29,693: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:48:29,696: ***************************************************
+2025-10-23 16:49:09,147: Error running WSGI application
+2025-10-23 16:49:09,157: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:09,158:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:09,158:     application = get_wsgi_application()
+2025-10-23 16:49:09,158: 
+2025-10-23 16:49:09,158:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:09,159:     django.setup(set_prefix=False)
+2025-10-23 16:49:09,159:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:09,159: 
+2025-10-23 16:49:09,159:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:09,159:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:09,160:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:09,160: 
+2025-10-23 16:49:09,160:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:09,160:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:09,160: 
+2025-10-23 16:49:09,160:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:09,161:     import_module(entry)
+2025-10-23 16:49:09,161:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:09,161: ***************************************************
+2025-10-23 16:49:09,161: If you're seeing an import error and don't know why,
+2025-10-23 16:49:09,161: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:09,161: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:09,162: ***************************************************
+2025-10-23 16:49:12,538: Error running WSGI application
+2025-10-23 16:49:12,543: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:12,543:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:12,544:     application = get_wsgi_application()
+2025-10-23 16:49:12,544: 
+2025-10-23 16:49:12,544:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:12,544:     django.setup(set_prefix=False)
+2025-10-23 16:49:12,544:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:12,544: 
+2025-10-23 16:49:12,545:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:12,545:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:12,545:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:12,545: 
+2025-10-23 16:49:12,550:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:12,551:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:12,551: 
+2025-10-23 16:49:12,551:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:12,551:     import_module(entry)
+2025-10-23 16:49:12,551:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:12,551: ***************************************************
+2025-10-23 16:49:12,551: If you're seeing an import error and don't know why,
+2025-10-23 16:49:12,552: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:12,552: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:12,552: ***************************************************
+2025-10-23 16:49:13,575: Error running WSGI application
+2025-10-23 16:49:13,583: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:13,584:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:13,584:     application = get_wsgi_application()
+2025-10-23 16:49:13,585: 
+2025-10-23 16:49:13,587:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:13,588:     django.setup(set_prefix=False)
+2025-10-23 16:49:13,588:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:13,588: 
+2025-10-23 16:49:13,588:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:13,588:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:13,588:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:13,588: 
+2025-10-23 16:49:13,589:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:13,589:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:13,589: 
+2025-10-23 16:49:13,589:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:13,589:     import_module(entry)
+2025-10-23 16:49:13,593:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:13,594: ***************************************************
+2025-10-23 16:49:13,594: If you're seeing an import error and don't know why,
+2025-10-23 16:49:13,594: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:13,594: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:13,594: ***************************************************
+2025-10-23 16:49:14,473: Error running WSGI application
+2025-10-23 16:49:14,476: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:14,476:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:14,476:     application = get_wsgi_application()
+2025-10-23 16:49:14,482: 
+2025-10-23 16:49:14,482:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:14,482:     django.setup(set_prefix=False)
+2025-10-23 16:49:14,483:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:14,483: 
+2025-10-23 16:49:14,483:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:14,483:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:14,483:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:14,486: 
+2025-10-23 16:49:14,486:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:14,486:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:14,486: 
+2025-10-23 16:49:14,488:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:14,488:     import_module(entry)
+2025-10-23 16:49:14,489:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:14,489: ***************************************************
+2025-10-23 16:49:14,489: If you're seeing an import error and don't know why,
+2025-10-23 16:49:14,489: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:14,492: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:14,492: ***************************************************
+2025-10-23 16:49:20,550: Error running WSGI application
+2025-10-23 16:49:20,553: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:20,553:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:20,553:     application = get_wsgi_application()
+2025-10-23 16:49:20,554: 
+2025-10-23 16:49:20,554:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:20,554:     django.setup(set_prefix=False)
+2025-10-23 16:49:20,554:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:20,554: 
+2025-10-23 16:49:20,555:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:20,555:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:20,555:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:20,555: 
+2025-10-23 16:49:20,555:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:20,556:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:20,556: 
+2025-10-23 16:49:20,556:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:20,556:     import_module(entry)
+2025-10-23 16:49:20,556:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:20,556: ***************************************************
+2025-10-23 16:49:20,557: If you're seeing an import error and don't know why,
+2025-10-23 16:49:20,557: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:20,557: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:20,557: ***************************************************
+2025-10-23 16:49:21,059: Error running WSGI application
+2025-10-23 16:49:21,062: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:21,062:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:21,062:     application = get_wsgi_application()
+2025-10-23 16:49:21,063: 
+2025-10-23 16:49:21,063:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:21,063:     django.setup(set_prefix=False)
+2025-10-23 16:49:21,063:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:21,064: 
+2025-10-23 16:49:21,064:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:21,064:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:21,064:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:21,065: 
+2025-10-23 16:49:21,065:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:21,065:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:21,065: 
+2025-10-23 16:49:21,065:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:21,066:     import_module(entry)
+2025-10-23 16:49:21,066:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:21,066: ***************************************************
+2025-10-23 16:49:21,066: If you're seeing an import error and don't know why,
+2025-10-23 16:49:21,066: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:21,067: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:21,067: ***************************************************
+2025-10-23 16:49:40,774: Error running WSGI application
+2025-10-23 16:49:40,781: ModuleNotFoundError: No module named 'rest_framework'
+2025-10-23 16:49:40,783:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 13, in <module>
+2025-10-23 16:49:40,784:     application = get_wsgi_application()
+2025-10-23 16:49:40,784: 
+2025-10-23 16:49:40,784:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 16:49:40,784:     django.setup(set_prefix=False)
+2025-10-23 16:49:40,784:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:40,784: 
+2025-10-23 16:49:40,785:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 16:49:40,785:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 16:49:40,785:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 16:49:40,785: 
+2025-10-23 16:49:40,785:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 16:49:40,785:     app_config = AppConfig.create(entry)
+2025-10-23 16:49:40,786: 
+2025-10-23 16:49:40,786:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 16:49:40,786:     import_module(entry)
+2025-10-23 16:49:40,786:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 16:49:40,790: ***************************************************
+2025-10-23 16:49:40,790: If you're seeing an import error and don't know why,
+2025-10-23 16:49:40,791: we have a dedicated help page to help you debug: 
+2025-10-23 16:49:40,792: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:49:40,792: ***************************************************
+2025-10-23 16:54:13,653: Error running WSGI application
+2025-10-23 16:54:13,672: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:54:13,672:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:54:13,672:     with open(venv_path) as f:
+2025-10-23 16:54:13,672:          ~~~~^^^^^^^^^^^
+2025-10-23 16:54:13,672: ***************************************************
+2025-10-23 16:54:13,673: If you're seeing an import error and don't know why,
+2025-10-23 16:54:13,673: we have a dedicated help page to help you debug: 
+2025-10-23 16:54:13,673: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:54:13,673: ***************************************************
+2025-10-23 16:54:45,234: Error running WSGI application
+2025-10-23 16:54:45,246: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:54:45,247:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:54:45,247:     with open(venv_path) as f:
+2025-10-23 16:54:45,247:          ~~~~^^^^^^^^^^^
+2025-10-23 16:54:45,247: ***************************************************
+2025-10-23 16:54:45,247: If you're seeing an import error and don't know why,
+2025-10-23 16:54:45,247: we have a dedicated help page to help you debug: 
+2025-10-23 16:54:45,248: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:54:45,248: ***************************************************
+2025-10-23 16:54:45,605: Error running WSGI application
+2025-10-23 16:54:45,607: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:54:45,608:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:54:45,608:     with open(venv_path) as f:
+2025-10-23 16:54:45,608:          ~~~~^^^^^^^^^^^
+2025-10-23 16:54:45,618: ***************************************************
+2025-10-23 16:54:45,618: If you're seeing an import error and don't know why,
+2025-10-23 16:54:45,618: we have a dedicated help page to help you debug: 
+2025-10-23 16:54:45,618: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:54:45,618: ***************************************************
+2025-10-23 16:54:46,028: Error running WSGI application
+2025-10-23 16:54:46,029: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:54:46,030:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:54:46,030:     with open(venv_path) as f:
+2025-10-23 16:54:46,030:          ~~~~^^^^^^^^^^^
+2025-10-23 16:54:46,030: ***************************************************
+2025-10-23 16:54:46,030: If you're seeing an import error and don't know why,
+2025-10-23 16:54:46,031: we have a dedicated help page to help you debug: 
+2025-10-23 16:54:46,031: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:54:46,031: ***************************************************
+2025-10-23 16:54:50,123: Error running WSGI application
+2025-10-23 16:54:50,126: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:54:50,126:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:54:50,126:     with open(venv_path) as f:
+2025-10-23 16:54:50,126:          ~~~~^^^^^^^^^^^
+2025-10-23 16:54:50,126: ***************************************************
+2025-10-23 16:54:50,127: If you're seeing an import error and don't know why,
+2025-10-23 16:54:50,127: we have a dedicated help page to help you debug: 
+2025-10-23 16:54:50,127: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:54:50,127: ***************************************************
+2025-10-23 16:54:50,581: Error running WSGI application
+2025-10-23 16:54:50,582: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:54:50,582:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:54:50,583:     with open(venv_path) as f:
+2025-10-23 16:54:50,583:          ~~~~^^^^^^^^^^^
+2025-10-23 16:54:50,583: ***************************************************
+2025-10-23 16:54:50,583: If you're seeing an import error and don't know why,
+2025-10-23 16:54:50,583: we have a dedicated help page to help you debug: 
+2025-10-23 16:54:50,584: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:54:50,584: ***************************************************
+2025-10-23 16:55:32,429: Error running WSGI application
+2025-10-23 16:55:32,431: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:55:32,432:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:55:32,433:     with open(venv_path) as f:
+2025-10-23 16:55:32,433:          ~~~~^^^^^^^^^^^
+2025-10-23 16:55:32,435: ***************************************************
+2025-10-23 16:55:32,435: If you're seeing an import error and don't know why,
+2025-10-23 16:55:32,435: we have a dedicated help page to help you debug: 
+2025-10-23 16:55:32,436: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:55:32,436: ***************************************************
+2025-10-23 16:55:44,708: Error running WSGI application
+2025-10-23 16:55:44,749: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:55:44,751:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:55:44,751:     with open(venv_path) as f:
+2025-10-23 16:55:44,751:          ~~~~^^^^^^^^^^^
+2025-10-23 16:55:44,755: ***************************************************
+2025-10-23 16:55:44,755: If you're seeing an import error and don't know why,
+2025-10-23 16:55:44,755: we have a dedicated help page to help you debug: 
+2025-10-23 16:55:44,755: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:55:44,755: ***************************************************
+2025-10-23 16:58:05,832: Error running WSGI application
+2025-10-23 16:58:05,834: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:58:05,835:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:58:05,835:     with open(venv_path) as f:
+2025-10-23 16:58:05,835:          ~~~~^^^^^^^^^^^
+2025-10-23 16:58:05,835: ***************************************************
+2025-10-23 16:58:05,842: If you're seeing an import error and don't know why,
+2025-10-23 16:58:05,842: we have a dedicated help page to help you debug: 
+2025-10-23 16:58:05,842: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:58:05,842: ***************************************************
+2025-10-23 16:58:24,141: Error running WSGI application
+2025-10-23 16:58:24,170: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:58:24,170:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:58:24,170:     with open(venv_path) as f:
+2025-10-23 16:58:24,175:          ~~~~^^^^^^^^^^^
+2025-10-23 16:58:24,175: ***************************************************
+2025-10-23 16:58:24,176: If you're seeing an import error and don't know why,
+2025-10-23 16:58:24,176: we have a dedicated help page to help you debug: 
+2025-10-23 16:58:24,177: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:58:24,177: ***************************************************
+2025-10-23 16:58:38,659: Error running WSGI application
+2025-10-23 16:58:38,679:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:58:38,679:     with open(venv_path) as f:
+2025-10-23 16:58:38,678: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:58:38,679:          ~~~~^^^^^^^^^^^
+2025-10-23 16:58:38,680: ***************************************************
+2025-10-23 16:58:38,680: If you're seeing an import error and don't know why,
+2025-10-23 16:58:38,680: we have a dedicated help page to help you debug: 
+2025-10-23 16:58:38,680: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:58:38,680: ***************************************************
+2025-10-23 16:58:45,181: Error running WSGI application
+2025-10-23 16:58:45,182: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:58:45,182:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:58:45,183:     with open(venv_path) as f:
+2025-10-23 16:58:45,183:          ~~~~^^^^^^^^^^^
+2025-10-23 16:58:45,183: ***************************************************
+2025-10-23 16:58:45,184: If you're seeing an import error and don't know why,
+2025-10-23 16:58:45,184: we have a dedicated help page to help you debug: 
+2025-10-23 16:58:45,184: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:58:45,184: ***************************************************
+2025-10-23 16:58:45,958: Error running WSGI application
+2025-10-23 16:58:45,959: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:58:45,959:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:58:45,959:     with open(venv_path) as f:
+2025-10-23 16:58:45,959:          ~~~~^^^^^^^^^^^
+2025-10-23 16:58:45,960: ***************************************************
+2025-10-23 16:58:45,960: If you're seeing an import error and don't know why,
+2025-10-23 16:58:45,960: we have a dedicated help page to help you debug: 
+2025-10-23 16:58:45,960: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:58:45,960: ***************************************************
+2025-10-23 16:59:06,968: Error running WSGI application
+2025-10-23 16:59:06,969: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:06,970:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:06,970:     with open(venv_path) as f:
+2025-10-23 16:59:06,970:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:06,970: ***************************************************
+2025-10-23 16:59:06,970: If you're seeing an import error and don't know why,
+2025-10-23 16:59:06,971: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:06,971: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:06,971: ***************************************************
+2025-10-23 16:59:07,447: Error running WSGI application
+2025-10-23 16:59:07,449: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:07,449:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:07,449:     with open(venv_path) as f:
+2025-10-23 16:59:07,449:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:07,449: ***************************************************
+2025-10-23 16:59:07,449: If you're seeing an import error and don't know why,
+2025-10-23 16:59:07,450: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:07,450: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:07,450: ***************************************************
+2025-10-23 16:59:22,537: Error running WSGI application
+2025-10-23 16:59:22,549: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:22,549:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:22,549:     with open(venv_path) as f:
+2025-10-23 16:59:22,549:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:22,549: ***************************************************
+2025-10-23 16:59:22,550: If you're seeing an import error and don't know why,
+2025-10-23 16:59:22,550: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:22,550: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:22,550: ***************************************************
+2025-10-23 16:59:52,594: Error running WSGI application
+2025-10-23 16:59:52,596: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:52,597:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:52,597:     with open(venv_path) as f:
+2025-10-23 16:59:52,598:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:52,598: ***************************************************
+2025-10-23 16:59:52,598: If you're seeing an import error and don't know why,
+2025-10-23 16:59:52,598: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:52,599: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:52,599: ***************************************************
+2025-10-23 16:59:53,060: Error running WSGI application
+2025-10-23 16:59:53,062: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:53,062:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:53,062:     with open(venv_path) as f:
+2025-10-23 16:59:53,062:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:53,063: ***************************************************
+2025-10-23 16:59:53,063: If you're seeing an import error and don't know why,
+2025-10-23 16:59:53,063: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:53,063: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:53,064: ***************************************************
+2025-10-23 16:59:57,006: Error running WSGI application
+2025-10-23 16:59:57,008: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:57,008:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:57,008:     with open(venv_path) as f:
+2025-10-23 16:59:57,009:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:57,009: ***************************************************
+2025-10-23 16:59:57,009: If you're seeing an import error and don't know why,
+2025-10-23 16:59:57,009: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:57,009: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:57,009: ***************************************************
+2025-10-23 16:59:57,460: Error running WSGI application
+2025-10-23 16:59:57,462: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 16:59:57,462:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 16:59:57,462:     with open(venv_path) as f:
+2025-10-23 16:59:57,462:          ~~~~^^^^^^^^^^^
+2025-10-23 16:59:57,463: ***************************************************
+2025-10-23 16:59:57,463: If you're seeing an import error and don't know why,
+2025-10-23 16:59:57,463: we have a dedicated help page to help you debug: 
+2025-10-23 16:59:57,463: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 16:59:57,468: ***************************************************
+2025-10-23 17:00:00,298: Error running WSGI application
+2025-10-23 17:00:00,300: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 17:00:00,300:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 17:00:00,300:     with open(venv_path) as f:
+2025-10-23 17:00:00,300:          ~~~~^^^^^^^^^^^
+2025-10-23 17:00:00,300: ***************************************************
+2025-10-23 17:00:00,300: If you're seeing an import error and don't know why,
+2025-10-23 17:00:00,301: we have a dedicated help page to help you debug: 
+2025-10-23 17:00:00,301: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:00:00,301: ***************************************************
+2025-10-23 17:00:12,592: Error running WSGI application
+2025-10-23 17:00:12,594: FileNotFoundError: [Errno 2] No such file or directory: '/home/BlackRosesS2/bookDelivery/env/bin/activate_this.py'
+2025-10-23 17:00:12,594:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 11, in <module>
+2025-10-23 17:00:12,594:     with open(venv_path) as f:
+2025-10-23 17:00:12,595:          ~~~~^^^^^^^^^^^
+2025-10-23 17:00:12,595: ***************************************************
+2025-10-23 17:00:12,595: If you're seeing an import error and don't know why,
+2025-10-23 17:00:12,595: we have a dedicated help page to help you debug: 
+2025-10-23 17:00:12,595: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:00:12,596: ***************************************************
+2025-10-23 17:02:27,789: Error running WSGI application
+2025-10-23 17:02:27,803: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:02:27,804:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:02:27,804:     application = get_wsgi_application()
+2025-10-23 17:02:27,804: 
+2025-10-23 17:02:27,805:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:02:27,805:     django.setup(set_prefix=False)
+2025-10-23 17:02:27,805:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:27,805: 
+2025-10-23 17:02:27,805:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:02:27,806:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:02:27,806:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:27,806: 
+2025-10-23 17:02:27,806:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:02:27,807:     app_config = AppConfig.create(entry)
+2025-10-23 17:02:27,807: 
+2025-10-23 17:02:27,807:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:02:27,807:     import_module(entry)
+2025-10-23 17:02:27,808:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:02:27,808: ***************************************************
+2025-10-23 17:02:27,808: If you're seeing an import error and don't know why,
+2025-10-23 17:02:27,808: we have a dedicated help page to help you debug: 
+2025-10-23 17:02:27,808: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:02:27,809: ***************************************************
+2025-10-23 17:02:29,422: Error running WSGI application
+2025-10-23 17:02:29,424: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:02:29,424:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:02:29,424:     application = get_wsgi_application()
+2025-10-23 17:02:29,424: 
+2025-10-23 17:02:29,424:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:02:29,424:     django.setup(set_prefix=False)
+2025-10-23 17:02:29,424:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:29,425: 
+2025-10-23 17:02:29,425:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:02:29,425:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:02:29,425:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:29,426: 
+2025-10-23 17:02:29,426:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:02:29,426:     app_config = AppConfig.create(entry)
+2025-10-23 17:02:29,426: 
+2025-10-23 17:02:29,427:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:02:29,427:     import_module(entry)
+2025-10-23 17:02:29,427:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:02:29,427: ***************************************************
+2025-10-23 17:02:29,427: If you're seeing an import error and don't know why,
+2025-10-23 17:02:29,428: we have a dedicated help page to help you debug: 
+2025-10-23 17:02:29,428: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:02:29,428: ***************************************************
+2025-10-23 17:02:30,265: Error running WSGI application
+2025-10-23 17:02:30,267: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:02:30,267:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:02:30,267:     application = get_wsgi_application()
+2025-10-23 17:02:30,267: 
+2025-10-23 17:02:30,268:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:02:30,268:     django.setup(set_prefix=False)
+2025-10-23 17:02:30,268:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:30,268: 
+2025-10-23 17:02:30,268:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:02:30,268:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:02:30,268:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:30,269: 
+2025-10-23 17:02:30,269:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:02:30,269:     app_config = AppConfig.create(entry)
+2025-10-23 17:02:30,269: 
+2025-10-23 17:02:30,269:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:02:30,269:     import_module(entry)
+2025-10-23 17:02:30,269:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:02:30,270: ***************************************************
+2025-10-23 17:02:30,270: If you're seeing an import error and don't know why,
+2025-10-23 17:02:30,270: we have a dedicated help page to help you debug: 
+2025-10-23 17:02:30,270: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:02:30,270: ***************************************************
+2025-10-23 17:02:49,307: Error running WSGI application
+2025-10-23 17:02:49,314: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:02:49,314:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:02:49,314:     application = get_wsgi_application()
+2025-10-23 17:02:49,314: 
+2025-10-23 17:02:49,315:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:02:49,315:     django.setup(set_prefix=False)
+2025-10-23 17:02:49,316:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:49,316: 
+2025-10-23 17:02:49,317:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:02:49,317:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:02:49,318:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:02:49,318: 
+2025-10-23 17:02:49,318:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:02:49,318:     app_config = AppConfig.create(entry)
+2025-10-23 17:02:49,318: 
+2025-10-23 17:02:49,319:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:02:49,319:     import_module(entry)
+2025-10-23 17:02:49,319:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:02:49,319: ***************************************************
+2025-10-23 17:02:49,319: If you're seeing an import error and don't know why,
+2025-10-23 17:02:49,319: we have a dedicated help page to help you debug: 
+2025-10-23 17:02:49,320: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:02:49,320: ***************************************************
+2025-10-23 17:03:41,256: Error running WSGI application
+2025-10-23 17:03:41,280: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:03:41,285:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:03:41,285:     application = get_wsgi_application()
+2025-10-23 17:03:41,285: 
+2025-10-23 17:03:41,285:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:03:41,286:     django.setup(set_prefix=False)
+2025-10-23 17:03:41,286:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:03:41,286: 
+2025-10-23 17:03:41,286:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:03:41,286:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:03:41,290:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:03:41,291: 
+2025-10-23 17:03:41,291:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:03:41,291:     app_config = AppConfig.create(entry)
+2025-10-23 17:03:41,291: 
+2025-10-23 17:03:41,293:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:03:41,293:     import_module(entry)
+2025-10-23 17:03:41,293:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:03:41,294: ***************************************************
+2025-10-23 17:03:41,294: If you're seeing an import error and don't know why,
+2025-10-23 17:03:41,294: we have a dedicated help page to help you debug: 
+2025-10-23 17:03:41,294: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:03:41,294: ***************************************************
+2025-10-23 17:04:02,445: Error running WSGI application
+2025-10-23 17:04:02,469: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:04:02,470:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:04:02,470:     application = get_wsgi_application()
+2025-10-23 17:04:02,470: 
+2025-10-23 17:04:02,470:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:04:02,470:     django.setup(set_prefix=False)
+2025-10-23 17:04:02,471:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:02,471: 
+2025-10-23 17:04:02,471:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:04:02,471:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:04:02,471:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:02,472: 
+2025-10-23 17:04:02,472:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:04:02,472:     app_config = AppConfig.create(entry)
+2025-10-23 17:04:02,472: 
+2025-10-23 17:04:02,480:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:04:02,480:     import_module(entry)
+2025-10-23 17:04:02,480:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:04:02,480: ***************************************************
+2025-10-23 17:04:02,480: If you're seeing an import error and don't know why,
+2025-10-23 17:04:02,480: we have a dedicated help page to help you debug: 
+2025-10-23 17:04:02,481: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:04:02,481: ***************************************************
+2025-10-23 17:04:10,618: Error running WSGI application
+2025-10-23 17:04:10,620: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:04:10,621:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:04:10,621:     application = get_wsgi_application()
+2025-10-23 17:04:10,621: 
+2025-10-23 17:04:10,622:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:04:10,622:     django.setup(set_prefix=False)
+2025-10-23 17:04:10,623:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:10,623: 
+2025-10-23 17:04:10,623:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:04:10,623:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:04:10,623:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:10,624: 
+2025-10-23 17:04:10,624:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:04:10,624:     app_config = AppConfig.create(entry)
+2025-10-23 17:04:10,624: 
+2025-10-23 17:04:10,624:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:04:10,624:     import_module(entry)
+2025-10-23 17:04:10,624:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:04:10,625: ***************************************************
+2025-10-23 17:04:10,625: If you're seeing an import error and don't know why,
+2025-10-23 17:04:10,625: we have a dedicated help page to help you debug: 
+2025-10-23 17:04:10,626: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:04:10,626: ***************************************************
+2025-10-23 17:04:12,702: Error running WSGI application
+2025-10-23 17:04:12,706: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:04:12,707:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:04:12,707:     application = get_wsgi_application()
+2025-10-23 17:04:12,708: 
+2025-10-23 17:04:12,708:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:04:12,708:     django.setup(set_prefix=False)
+2025-10-23 17:04:12,708:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:12,708: 
+2025-10-23 17:04:12,709:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:04:12,709:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:04:12,709:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:12,709: 
+2025-10-23 17:04:12,709:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:04:12,710:     app_config = AppConfig.create(entry)
+2025-10-23 17:04:12,710: 
+2025-10-23 17:04:12,711:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:04:12,711:     import_module(entry)
+2025-10-23 17:04:12,711:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:04:12,712: ***************************************************
+2025-10-23 17:04:12,713: If you're seeing an import error and don't know why,
+2025-10-23 17:04:12,713: we have a dedicated help page to help you debug: 
+2025-10-23 17:04:12,713: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:04:12,713: ***************************************************
+2025-10-23 17:04:23,304: Error running WSGI application
+2025-10-23 17:04:23,312: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:04:23,312:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:04:23,312:     application = get_wsgi_application()
+2025-10-23 17:04:23,312: 
+2025-10-23 17:04:23,313:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:04:23,313:     django.setup(set_prefix=False)
+2025-10-23 17:04:23,313:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:23,313: 
+2025-10-23 17:04:23,319:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:04:23,319:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:04:23,320:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:23,320: 
+2025-10-23 17:04:23,320:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:04:23,320:     app_config = AppConfig.create(entry)
+2025-10-23 17:04:23,324: 
+2025-10-23 17:04:23,325:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:04:23,325:     import_module(entry)
+2025-10-23 17:04:23,325:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:04:23,325: ***************************************************
+2025-10-23 17:04:23,325: If you're seeing an import error and don't know why,
+2025-10-23 17:04:23,325: we have a dedicated help page to help you debug: 
+2025-10-23 17:04:23,326: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:04:23,326: ***************************************************
+2025-10-23 17:04:23,848: Error running WSGI application
+2025-10-23 17:04:23,849: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:04:23,849:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:04:23,850:     application = get_wsgi_application()
+2025-10-23 17:04:23,850: 
+2025-10-23 17:04:23,850:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:04:23,850:     django.setup(set_prefix=False)
+2025-10-23 17:04:23,850:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:23,850: 
+2025-10-23 17:04:23,850:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:04:23,851:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:04:23,851:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:04:23,851: 
+2025-10-23 17:04:23,851:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:04:23,851:     app_config = AppConfig.create(entry)
+2025-10-23 17:04:23,851: 
+2025-10-23 17:04:23,852:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:04:23,852:     import_module(entry)
+2025-10-23 17:04:23,852:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:04:23,852: ***************************************************
+2025-10-23 17:04:23,852: If you're seeing an import error and don't know why,
+2025-10-23 17:04:23,852: we have a dedicated help page to help you debug: 
+2025-10-23 17:04:23,853: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:04:23,853: ***************************************************
+2025-10-23 17:05:04,685: Error running WSGI application
+2025-10-23 17:05:04,725: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:05:04,730:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:05:04,731:     application = get_wsgi_application()
+2025-10-23 17:05:04,731: 
+2025-10-23 17:05:04,731:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:05:04,731:     django.setup(set_prefix=False)
+2025-10-23 17:05:04,731:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:04,731: 
+2025-10-23 17:05:04,732:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:05:04,732:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:05:04,732:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:04,732: 
+2025-10-23 17:05:04,732:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:05:04,732:     app_config = AppConfig.create(entry)
+2025-10-23 17:05:04,738: 
+2025-10-23 17:05:04,738:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:05:04,738:     import_module(entry)
+2025-10-23 17:05:04,739:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:05:04,739: ***************************************************
+2025-10-23 17:05:04,739: If you're seeing an import error and don't know why,
+2025-10-23 17:05:04,739: we have a dedicated help page to help you debug: 
+2025-10-23 17:05:04,739: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:05:04,739: ***************************************************
+2025-10-23 17:05:08,208: Error running WSGI application
+2025-10-23 17:05:08,214: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:05:08,214:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:05:08,214:     application = get_wsgi_application()
+2025-10-23 17:05:08,215: 
+2025-10-23 17:05:08,215:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:05:08,215:     django.setup(set_prefix=False)
+2025-10-23 17:05:08,215:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:08,215: 
+2025-10-23 17:05:08,215:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:05:08,219:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:05:08,219:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:08,219: 
+2025-10-23 17:05:08,219:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:05:08,220:     app_config = AppConfig.create(entry)
+2025-10-23 17:05:08,220: 
+2025-10-23 17:05:08,220:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:05:08,220:     import_module(entry)
+2025-10-23 17:05:08,220:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:05:08,222: ***************************************************
+2025-10-23 17:05:08,223: If you're seeing an import error and don't know why,
+2025-10-23 17:05:08,223: we have a dedicated help page to help you debug: 
+2025-10-23 17:05:08,223: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:05:08,223: ***************************************************
+2025-10-23 17:05:08,795: Error running WSGI application
+2025-10-23 17:05:08,803: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:05:08,803:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:05:08,806:     application = get_wsgi_application()
+2025-10-23 17:05:08,807: 
+2025-10-23 17:05:08,808:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:05:08,808:     django.setup(set_prefix=False)
+2025-10-23 17:05:08,808:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:08,808: 
+2025-10-23 17:05:08,814:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:05:08,814:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:05:08,815:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:08,815: 
+2025-10-23 17:05:08,821:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:05:08,822:     app_config = AppConfig.create(entry)
+2025-10-23 17:05:08,824: 
+2025-10-23 17:05:08,825:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:05:08,826:     import_module(entry)
+2025-10-23 17:05:08,826:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:05:08,826: ***************************************************
+2025-10-23 17:05:08,831: If you're seeing an import error and don't know why,
+2025-10-23 17:05:08,831: we have a dedicated help page to help you debug: 
+2025-10-23 17:05:08,831: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:05:08,831: ***************************************************
+2025-10-23 17:05:13,262: Error running WSGI application
+2025-10-23 17:05:13,291: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:05:13,291:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:05:13,291:     application = get_wsgi_application()
+2025-10-23 17:05:13,291: 
+2025-10-23 17:05:13,292:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:05:13,292:     django.setup(set_prefix=False)
+2025-10-23 17:05:13,292:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:13,292: 
+2025-10-23 17:05:13,292:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:05:13,293:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:05:13,295:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:13,298: 
+2025-10-23 17:05:13,299:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:05:13,299:     app_config = AppConfig.create(entry)
+2025-10-23 17:05:13,299: 
+2025-10-23 17:05:13,300:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:05:13,300:     import_module(entry)
+2025-10-23 17:05:13,300:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:05:13,300: ***************************************************
+2025-10-23 17:05:13,300: If you're seeing an import error and don't know why,
+2025-10-23 17:05:13,301: we have a dedicated help page to help you debug: 
+2025-10-23 17:05:13,301: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:05:13,301: ***************************************************
+2025-10-23 17:05:13,857: Error running WSGI application
+2025-10-23 17:05:13,859: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 17:05:13,859:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 17:05:13,865:     application = get_wsgi_application()
+2025-10-23 17:05:13,865: 
+2025-10-23 17:05:13,865:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 17:05:13,865:     django.setup(set_prefix=False)
+2025-10-23 17:05:13,866:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:13,866: 
+2025-10-23 17:05:13,868:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 17:05:13,869:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 17:05:13,869:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 17:05:13,870: 
+2025-10-23 17:05:13,870:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 17:05:13,870:     app_config = AppConfig.create(entry)
+2025-10-23 17:05:13,870: 
+2025-10-23 17:05:13,870:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 17:05:13,870:     import_module(entry)
+2025-10-23 17:05:13,871:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 17:05:13,871: ***************************************************
+2025-10-23 17:05:13,871: If you're seeing an import error and don't know why,
+2025-10-23 17:05:13,871: we have a dedicated help page to help you debug: 
+2025-10-23 17:05:13,873: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 17:05:13,873: ***************************************************
+2025-10-23 21:48:14,155: Error running WSGI application
+2025-10-23 21:48:14,218: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 21:48:14,218:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 21:48:14,218:     application = get_wsgi_application()
+2025-10-23 21:48:14,219: 
+2025-10-23 21:48:14,219:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 21:48:14,219:     django.setup(set_prefix=False)
+2025-10-23 21:48:14,219:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 21:48:14,219: 
+2025-10-23 21:48:14,220:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 21:48:14,220:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 21:48:14,220:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 21:48:14,221: 
+2025-10-23 21:48:14,221:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 21:48:14,221:     app_config = AppConfig.create(entry)
+2025-10-23 21:48:14,221: 
+2025-10-23 21:48:14,222:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 21:48:14,222:     import_module(entry)
+2025-10-23 21:48:14,222:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 21:48:14,223: ***************************************************
+2025-10-23 21:48:14,223: If you're seeing an import error and don't know why,
+2025-10-23 21:48:14,223: we have a dedicated help page to help you debug: 
+2025-10-23 21:48:14,223: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 21:48:14,224: ***************************************************
+2025-10-23 21:48:15,141: Error running WSGI application
+2025-10-23 21:48:15,143: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 21:48:15,143:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 21:48:15,147:     application = get_wsgi_application()
+2025-10-23 21:48:15,147: 
+2025-10-23 21:48:15,149:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 21:48:15,150:     django.setup(set_prefix=False)
+2025-10-23 21:48:15,150:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 21:48:15,150: 
+2025-10-23 21:48:15,151:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 21:48:15,152:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 21:48:15,154:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 21:48:15,154: 
+2025-10-23 21:48:15,154:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 21:48:15,155:     app_config = AppConfig.create(entry)
+2025-10-23 21:48:15,155: 
+2025-10-23 21:48:15,156:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 21:48:15,156:     import_module(entry)
+2025-10-23 21:48:15,157:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 21:48:15,157: ***************************************************
+2025-10-23 21:48:15,158: If you're seeing an import error and don't know why,
+2025-10-23 21:48:15,158: we have a dedicated help page to help you debug: 
+2025-10-23 21:48:15,159: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 21:48:15,160: ***************************************************
+2025-10-23 21:48:30,771: Error running WSGI application
+2025-10-23 21:48:30,782: ModuleNotFoundError: No module named 'debug_toolbar'
+2025-10-23 21:48:30,782:   File "/var/www/blackrosess2_pythonanywhere_com_wsgi.py", line 18, in <module>
+2025-10-23 21:48:30,784:     application = get_wsgi_application()
+2025-10-23 21:48:30,787: 
+2025-10-23 21:48:30,787:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+2025-10-23 21:48:30,788:     django.setup(set_prefix=False)
+2025-10-23 21:48:30,788:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2025-10-23 21:48:30,788: 
+2025-10-23 21:48:30,788:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/__init__.py", line 24, in setup
+2025-10-23 21:48:30,789:     apps.populate(settings.INSTALLED_APPS)
+2025-10-23 21:48:30,789:     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-23 21:48:30,790: 
+2025-10-23 21:48:30,790:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/registry.py", line 91, in populate
+2025-10-23 21:48:30,791:     app_config = AppConfig.create(entry)
+2025-10-23 21:48:30,792: 
+2025-10-23 21:48:30,793:   File "/home/BlackRosesS2/bookDelivery/env/lib/python3.13/site-packages/django/apps/config.py", line 193, in create
+2025-10-23 21:48:30,793:     import_module(entry)
+2025-10-23 21:48:30,793:     ~~~~~~~~~~~~~^^^^^^^
+2025-10-23 21:48:30,793: ***************************************************
+2025-10-23 21:48:30,794: If you're seeing an import error and don't know why,
+2025-10-23 21:48:30,794: we have a dedicated help page to help you debug: 
+2025-10-23 21:48:30,795: https://help.pythonanywhere.com/pages/DebuggingImportError/
+2025-10-23 21:48:30,795: ***************************************************
