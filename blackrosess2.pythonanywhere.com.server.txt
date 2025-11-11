@@ -1,0 +1,1911 @@
+2025-10-16 22:29:58 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 16 22:29:58 2025] ***
+2025-10-16 22:29:58 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-16 22:29:58 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-16 22:29:58 nodename: blue-liveweb45
+2025-10-16 22:29:58 machine: x86_64
+2025-10-16 22:29:58 clock source: unix
+2025-10-16 22:29:58 pcre jit disabled
+2025-10-16 22:29:58 detected number of CPU cores: 4
+2025-10-16 22:29:58 current working directory: /home/BlackRosesS2
+2025-10-16 22:29:58 detected binary path: /usr/local/bin/uwsgi
+2025-10-16 22:29:58 *** dumping internal routing table ***
+2025-10-16 22:29:58 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-16 22:29:58 *** end of the internal routing table ***
+2025-10-16 22:29:58 chdir() to /home/BlackRosesS2/
+2025-10-16 22:29:58 your processes number limit is 256
+2025-10-16 22:29:58 your memory page size is 4096 bytes
+2025-10-16 22:29:58 detected max file descriptor number: 123456
+2025-10-16 22:29:58 building mime-types dictionary from file /etc/mime.types...
+2025-10-16 22:29:58 1516 entry found
+2025-10-16 22:29:58 lock engine: pthread robust mutexes
+2025-10-16 22:29:58 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-16 22:29:58 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-16 22:29:58 Python version: 3.9.21 (main, Jan 16 2025, 11:31:13)  [GCC 11.4.0]
+2025-10-16 22:29:58 Python main interpreter initialized at 0x63aca25466f0
+2025-10-16 22:29:58 python threads support enabled
+2025-10-16 22:29:58 your server socket listen backlog is limited to 100 connections
+2025-10-16 22:29:58 your mercy for graceful operations on workers is 60 seconds
+2025-10-16 22:29:58 setting request body buffering size to 65536 bytes
+2025-10-16 22:29:58 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-16 22:29:58 *** Operational MODE: single process ***
+2025-10-16 22:29:58 initialized 38 metrics
+2025-10-16 22:29:58 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x63aca25466f0 pid: 1 (default app)
+2025-10-16 22:29:58 *** uWSGI is running in multiple interpreter mode ***
+2025-10-16 22:29:58 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-16 22:29:58 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-16 22:29:58 metrics collector thread started
+2025-10-16 22:29:58 spawned 2 offload threads for uWSGI worker 1
+2025-10-16 22:29:59 announcing my loyalty to the Emperor...
+2025-10-16 22:51:59 Thu Oct 16 22:51:59 2025 - received message 0 from emperor
+2025-10-16 22:51:59 SIGINT/SIGTERM received...killing workers...
+2025-10-16 22:52:00 worker 1 buried after 1 seconds
+2025-10-16 22:52:00 goodbye to uWSGI.
+2025-10-16 22:52:00 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-16 22:52:06 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 16 22:52:06 2025] ***
+2025-10-16 22:52:06 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-16 22:52:06 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-16 22:52:06 nodename: blue-liveweb45
+2025-10-16 22:52:06 machine: x86_64
+2025-10-16 22:52:06 clock source: unix
+2025-10-16 22:52:06 pcre jit disabled
+2025-10-16 22:52:06 detected number of CPU cores: 4
+2025-10-16 22:52:06 current working directory: /home/BlackRosesS2
+2025-10-16 22:52:06 detected binary path: /usr/local/bin/uwsgi
+2025-10-16 22:52:06 *** dumping internal routing table ***
+2025-10-16 22:52:06 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-16 22:52:06 *** end of the internal routing table ***
+2025-10-16 22:52:06 chdir() to /home/BlackRosesS2/
+2025-10-16 22:52:06 your processes number limit is 256
+2025-10-16 22:52:06 your memory page size is 4096 bytes
+2025-10-16 22:52:06 detected max file descriptor number: 123456
+2025-10-16 22:52:06 building mime-types dictionary from file /etc/mime.types...
+2025-10-16 22:52:06 1516 entry found
+2025-10-16 22:52:06 lock engine: pthread robust mutexes
+2025-10-16 22:52:06 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-16 22:52:06 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-16 22:52:06 Python version: 3.10.12 (main, Nov  6 2024, 20:22:13) [GCC 11.4.0]
+2025-10-16 22:52:06 PEP 405 virtualenv detected: /home/BlackRosesS2/env
+2025-10-16 22:52:06 Set PythonHome to /home/BlackRosesS2/env
+2025-10-16 22:52:06 Python main interpreter initialized at 0x5833a01748c0
+2025-10-16 22:52:06 python threads support enabled
+2025-10-16 22:52:06 your server socket listen backlog is limited to 100 connections
+2025-10-16 22:52:06 your mercy for graceful operations on workers is 60 seconds
+2025-10-16 22:52:06 setting request body buffering size to 65536 bytes
+2025-10-16 22:52:06 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-16 22:52:06 *** Operational MODE: single process ***
+2025-10-16 22:52:06 initialized 38 metrics
+2025-10-16 22:52:06 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x5833a01748c0 pid: 1 (default app)
+2025-10-16 22:52:06 *** uWSGI is running in multiple interpreter mode ***
+2025-10-16 22:52:06 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-16 22:52:06 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-16 22:52:06 metrics collector thread started
+2025-10-16 22:52:06 spawned 2 offload threads for uWSGI worker 1
+2025-10-16 22:52:09 announcing my loyalty to the Emperor...
+2025-10-16 23:04:44 Thu Oct 16 23:04:44 2025 - received message 0 from emperor
+2025-10-16 23:04:44 SIGINT/SIGTERM received...killing workers...
+2025-10-16 23:04:45 worker 1 buried after 1 seconds
+2025-10-16 23:04:45 goodbye to uWSGI.
+2025-10-16 23:04:45 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-16 23:04:50 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 16 23:04:49 2025] ***
+2025-10-16 23:04:50 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-16 23:04:50 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-16 23:04:50 nodename: blue-liveweb45
+2025-10-16 23:04:50 machine: x86_64
+2025-10-16 23:04:50 clock source: unix
+2025-10-16 23:04:50 pcre jit disabled
+2025-10-16 23:04:50 detected number of CPU cores: 4
+2025-10-16 23:04:50 current working directory: /home/BlackRosesS2
+2025-10-16 23:04:50 detected binary path: /usr/local/bin/uwsgi
+2025-10-16 23:04:50 *** dumping internal routing table ***
+2025-10-16 23:04:50 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-16 23:04:50 *** end of the internal routing table ***
+2025-10-16 23:04:50 chdir() to /home/BlackRosesS2/
+2025-10-16 23:04:50 your processes number limit is 256
+2025-10-16 23:04:50 your memory page size is 4096 bytes
+2025-10-16 23:04:50 detected max file descriptor number: 123456
+2025-10-16 23:04:50 building mime-types dictionary from file /etc/mime.types...
+2025-10-16 23:04:50 1516 entry found
+2025-10-16 23:04:50 lock engine: pthread robust mutexes
+2025-10-16 23:04:50 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-16 23:04:50 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-16 23:04:50 Python version: 3.10.12 (main, Nov  6 2024, 20:22:13) [GCC 11.4.0]
+2025-10-16 23:04:50 PEP 405 virtualenv detected: /home/BlackRosesS2/env
+2025-10-16 23:04:50 Set PythonHome to /home/BlackRosesS2/env
+2025-10-16 23:04:50 Python main interpreter initialized at 0x5d5b196238c0
+2025-10-16 23:04:50 python threads support enabled
+2025-10-16 23:04:50 your server socket listen backlog is limited to 100 connections
+2025-10-16 23:04:50 your mercy for graceful operations on workers is 60 seconds
+2025-10-16 23:04:50 setting request body buffering size to 65536 bytes
+2025-10-16 23:04:50 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-16 23:04:50 *** Operational MODE: single process ***
+2025-10-16 23:04:50 initialized 38 metrics
+2025-10-16 23:04:50 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x5d5b196238c0 pid: 1 (default app)
+2025-10-16 23:04:50 *** uWSGI is running in multiple interpreter mode ***
+2025-10-16 23:04:50 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-16 23:04:50 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-16 23:04:50 metrics collector thread started
+2025-10-16 23:04:50 spawned 2 offload threads for uWSGI worker 1
+2025-10-16 23:04:50 announcing my loyalty to the Emperor...
+2025-10-16 23:12:34 Thu Oct 16 23:12:34 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-16 23:12:34 ...gracefully killing workers...
+2025-10-16 23:12:34 Gracefully killing worker 1 (pid: 2)...
+2025-10-16 23:12:35 Thu Oct 16 23:12:35 2025 - received message 0 from emperor
+2025-10-16 23:12:35 SIGINT/SIGTERM received...killing workers...
+2025-10-16 23:12:35 worker 1 buried after 0 seconds
+2025-10-16 23:12:35 goodbye to uWSGI.
+2025-10-16 23:12:35 unlink(): No such file or directory [core/uwsgi.c line 1654]
+2025-10-16 23:12:50 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 16 23:12:50 2025] ***
+2025-10-16 23:12:50 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-16 23:12:50 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-16 23:12:50 nodename: blue-liveweb21
+2025-10-16 23:12:50 machine: x86_64
+2025-10-16 23:12:50 clock source: unix
+2025-10-16 23:12:50 pcre jit disabled
+2025-10-16 23:12:50 detected number of CPU cores: 4
+2025-10-16 23:12:50 current working directory: /home/BlackRosesS2
+2025-10-16 23:12:50 detected binary path: /usr/local/bin/uwsgi
+2025-10-16 23:12:50 *** dumping internal routing table ***
+2025-10-16 23:12:50 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-16 23:12:50 *** end of the internal routing table ***
+2025-10-16 23:12:50 chdir() to /home/BlackRosesS2/
+2025-10-16 23:12:50 your processes number limit is 256
+2025-10-16 23:12:50 your memory page size is 4096 bytes
+2025-10-16 23:12:50 detected max file descriptor number: 123456
+2025-10-16 23:12:50 building mime-types dictionary from file /etc/mime.types...
+2025-10-16 23:12:50 1516 entry found
+2025-10-16 23:12:50 lock engine: pthread robust mutexes
+2025-10-16 23:12:50 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-16 23:12:50 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-16 23:12:50 Python version: 3.10.12 (main, Nov  6 2024, 20:22:13) [GCC 11.4.0]
+2025-10-16 23:12:50 Python main interpreter initialized at 0x58470bd9c8c0
+2025-10-16 23:12:50 python threads support enabled
+2025-10-16 23:12:50 your server socket listen backlog is limited to 100 connections
+2025-10-16 23:12:50 your mercy for graceful operations on workers is 60 seconds
+2025-10-16 23:12:50 setting request body buffering size to 65536 bytes
+2025-10-16 23:12:50 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-16 23:12:50 *** Operational MODE: single process ***
+2025-10-16 23:12:50 initialized 38 metrics
+2025-10-16 23:12:50 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x58470bd9c8c0 pid: 1 (default app)
+2025-10-16 23:12:50 *** uWSGI is running in multiple interpreter mode ***
+2025-10-16 23:12:50 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-16 23:12:50 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-16 23:12:50 metrics collector thread started
+2025-10-16 23:12:50 spawned 2 offload threads for uWSGI worker 1
+2025-10-16 23:12:50 announcing my loyalty to the Emperor...
+2025-10-18 01:12:53 workers have been inactive for more than 93600 seconds (1760749972-1760656371)
+2025-10-18 01:12:53 cheap mode enabled: waiting for socket connection...
+2025-10-21 21:17:45 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:17:45 2025] ***
+2025-10-21 21:17:45 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:17:45 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:17:45 nodename: blue-liveweb3
+2025-10-21 21:17:45 machine: x86_64
+2025-10-21 21:17:45 clock source: unix
+2025-10-21 21:17:45 pcre jit disabled
+2025-10-21 21:17:45 detected number of CPU cores: 4
+2025-10-21 21:17:45 current working directory: /home/BlackRosesS2
+2025-10-21 21:17:45 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:17:45 *** dumping internal routing table ***
+2025-10-21 21:17:45 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:17:45 *** end of the internal routing table ***
+2025-10-21 21:17:45 chdir() to /home/BlackRosesS2/
+2025-10-21 21:17:45 your processes number limit is 256
+2025-10-21 21:17:45 your memory page size is 4096 bytes
+2025-10-21 21:17:45 detected max file descriptor number: 123456
+2025-10-21 21:17:45 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:17:45 1516 entry found
+2025-10-21 21:17:45 lock engine: pthread robust mutexes
+2025-10-21 21:17:45 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:17:45 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:17:45 Python version: 3.10.12 (main, Nov  6 2024, 20:22:13) [GCC 11.4.0]
+2025-10-21 21:17:45 Python main interpreter initialized at 0x5f9c9bd298c0
+2025-10-21 21:17:45 python threads support enabled
+2025-10-21 21:17:45 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:17:45 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:17:45 setting request body buffering size to 65536 bytes
+2025-10-21 21:17:45 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:17:45 *** Operational MODE: single process ***
+2025-10-21 21:17:45 initialized 38 metrics
+2025-10-21 21:17:45 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x5f9c9bd298c0 pid: 1 (default app)
+2025-10-21 21:17:45 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:17:45 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:17:45 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:17:45 metrics collector thread started
+2025-10-21 21:17:45 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:17:48 announcing my loyalty to the Emperor...
+2025-10-21 21:27:33 Tue Oct 21 21:27:33 2025 - received message 0 from emperor
+2025-10-21 21:27:33 SIGINT/SIGTERM received...killing workers...
+2025-10-21 21:27:34 worker 1 buried after 1 seconds
+2025-10-21 21:27:34 goodbye to uWSGI.
+2025-10-21 21:27:34 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-21 21:27:39 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:27:39 2025] ***
+2025-10-21 21:27:39 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:27:39 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:27:39 nodename: blue-liveweb3
+2025-10-21 21:27:39 machine: x86_64
+2025-10-21 21:27:39 clock source: unix
+2025-10-21 21:27:39 pcre jit disabled
+2025-10-21 21:27:39 detected number of CPU cores: 4
+2025-10-21 21:27:39 current working directory: /home/BlackRosesS2
+2025-10-21 21:27:39 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:27:39 *** dumping internal routing table ***
+2025-10-21 21:27:39 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:27:39 *** end of the internal routing table ***
+2025-10-21 21:27:39 chdir() to /home/BlackRosesS2/
+2025-10-21 21:27:39 your processes number limit is 256
+2025-10-21 21:27:39 your memory page size is 4096 bytes
+2025-10-21 21:27:39 detected max file descriptor number: 123456
+2025-10-21 21:27:39 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:27:39 1516 entry found
+2025-10-21 21:27:39 lock engine: pthread robust mutexes
+2025-10-21 21:27:39 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:27:39 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:27:39 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:27:39 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:27:39 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:27:39 Python main interpreter initialized at 0x71cb49c39ab0
+2025-10-21 21:27:39 python threads support enabled
+2025-10-21 21:27:39 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:27:39 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:27:39 setting request body buffering size to 65536 bytes
+2025-10-21 21:27:39 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:27:39 *** Operational MODE: single process ***
+2025-10-21 21:27:39 initialized 38 metrics
+2025-10-21 21:27:39 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x71cb49c39ab0 pid: 1 (default app)
+2025-10-21 21:27:39 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:27:39 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:27:39 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:27:39 metrics collector thread started
+2025-10-21 21:27:39 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:27:40 announcing my loyalty to the Emperor...
+2025-10-21 21:29:41 Tue Oct 21 21:29:41 2025 - received message 0 from emperor
+2025-10-21 21:29:41 SIGINT/SIGTERM received...killing workers...
+2025-10-21 21:29:42 worker 1 buried after 1 seconds
+2025-10-21 21:29:42 goodbye to uWSGI.
+2025-10-21 21:29:42 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-21 21:29:46 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:29:46 2025] ***
+2025-10-21 21:29:46 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:29:46 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:29:46 nodename: blue-liveweb3
+2025-10-21 21:29:46 machine: x86_64
+2025-10-21 21:29:46 clock source: unix
+2025-10-21 21:29:46 pcre jit disabled
+2025-10-21 21:29:46 detected number of CPU cores: 4
+2025-10-21 21:29:46 current working directory: /home/BlackRosesS2
+2025-10-21 21:29:46 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:29:46 *** dumping internal routing table ***
+2025-10-21 21:29:46 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:29:46 *** end of the internal routing table ***
+2025-10-21 21:29:46 chdir() to /home/BlackRosesS2/
+2025-10-21 21:29:46 your processes number limit is 256
+2025-10-21 21:29:46 your memory page size is 4096 bytes
+2025-10-21 21:29:46 detected max file descriptor number: 123456
+2025-10-21 21:29:46 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:29:46 1516 entry found
+2025-10-21 21:29:46 lock engine: pthread robust mutexes
+2025-10-21 21:29:46 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:29:46 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:29:46 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:29:46 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:29:46 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:29:46 Python main interpreter initialized at 0x744088362ab0
+2025-10-21 21:29:46 python threads support enabled
+2025-10-21 21:29:46 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:29:46 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:29:46 setting request body buffering size to 65536 bytes
+2025-10-21 21:29:46 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:29:46 *** Operational MODE: single process ***
+2025-10-21 21:29:46 initialized 38 metrics
+2025-10-21 21:29:46 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x744088362ab0 pid: 1 (default app)
+2025-10-21 21:29:46 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:29:46 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:29:46 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:29:46 metrics collector thread started
+2025-10-21 21:29:46 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:29:47 Tue Oct 21 21:29:47 2025 - SIGPIPE: writing to a closed pipe/socket/fd (probably the client disconnected) on request / (ip 10.0.4.218) !!!
+2025-10-21 21:29:47 Tue Oct 21 21:29:47 2025 - uwsgi_response_writev_headers_and_body_do(): Broken pipe [core/writer.c line 306] during GET / (10.0.4.218)
+2025-10-21 21:29:47 announcing my loyalty to the Emperor...
+2025-10-21 21:31:41 Tue Oct 21 21:31:41 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 21:31:41 ...gracefully killing workers...
+2025-10-21 21:31:41 Gracefully killing worker 1 (pid: 2)...
+2025-10-21 21:31:50 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:31:42 2025] ***
+2025-10-21 21:31:50 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:31:50 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:31:50 nodename: blue-liveweb3
+2025-10-21 21:31:50 machine: x86_64
+2025-10-21 21:31:50 clock source: unix
+2025-10-21 21:31:50 pcre jit disabled
+2025-10-21 21:31:50 detected number of CPU cores: 4
+2025-10-21 21:31:50 current working directory: /home/BlackRosesS2
+2025-10-21 21:31:50 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:31:50 *** dumping internal routing table ***
+2025-10-21 21:31:50 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:31:50 *** end of the internal routing table ***
+2025-10-21 21:31:50 chdir() to /home/BlackRosesS2/
+2025-10-21 21:31:50 your processes number limit is 256
+2025-10-21 21:31:50 your memory page size is 4096 bytes
+2025-10-21 21:31:50 detected max file descriptor number: 123456
+2025-10-21 21:31:50 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:31:50 1516 entry found
+2025-10-21 21:31:50 lock engine: pthread robust mutexes
+2025-10-21 21:31:50 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:31:50 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-21 21:31:50 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:31:50 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:31:50 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:31:50 Python main interpreter initialized at 0x7e7271cb1ab0
+2025-10-21 21:31:50 python threads support enabled
+2025-10-21 21:31:50 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:31:50 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:31:50 setting request body buffering size to 65536 bytes
+2025-10-21 21:31:50 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:31:50 *** Operational MODE: single process ***
+2025-10-21 21:31:50 initialized 38 metrics
+2025-10-21 21:31:50 WSGI app 0 (mountpoint='') ready in 8 seconds on interpreter 0x7e7271cb1ab0 pid: 1 (default app)
+2025-10-21 21:31:50 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:31:50 spawned uWSGI master process (pid: 1)
+2025-10-21 21:31:50 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-21 21:31:50 metrics collector thread started
+2025-10-21 21:31:50 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:35:13 Tue Oct 21 21:35:13 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 21:35:13 ...gracefully killing workers...
+2025-10-21 21:35:13 Gracefully killing worker 1 (pid: 7)...
+2025-10-21 21:35:15 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:35:14 2025] ***
+2025-10-21 21:35:15 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:35:15 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:35:15 nodename: blue-liveweb3
+2025-10-21 21:35:15 machine: x86_64
+2025-10-21 21:35:15 clock source: unix
+2025-10-21 21:35:15 pcre jit disabled
+2025-10-21 21:35:15 detected number of CPU cores: 4
+2025-10-21 21:35:15 current working directory: /home/BlackRosesS2
+2025-10-21 21:35:15 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:35:15 *** dumping internal routing table ***
+2025-10-21 21:35:15 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:35:15 *** end of the internal routing table ***
+2025-10-21 21:35:15 chdir() to /home/BlackRosesS2/
+2025-10-21 21:35:15 your processes number limit is 256
+2025-10-21 21:35:15 your memory page size is 4096 bytes
+2025-10-21 21:35:15 detected max file descriptor number: 123456
+2025-10-21 21:35:15 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:35:15 1516 entry found
+2025-10-21 21:35:15 lock engine: pthread robust mutexes
+2025-10-21 21:35:15 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:35:15 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 7
+2025-10-21 21:35:15 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:35:15 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:35:15 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:35:15 Python main interpreter initialized at 0x7f4891d6aab0
+2025-10-21 21:35:15 python threads support enabled
+2025-10-21 21:35:15 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:35:15 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:35:15 setting request body buffering size to 65536 bytes
+2025-10-21 21:35:15 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:35:15 *** Operational MODE: single process ***
+2025-10-21 21:35:15 initialized 38 metrics
+2025-10-21 21:35:15 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7f4891d6aab0 pid: 1 (default app)
+2025-10-21 21:35:15 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:35:15 spawned uWSGI master process (pid: 1)
+2025-10-21 21:35:15 spawned uWSGI worker 1 (pid: 12, cores: 1)
+2025-10-21 21:35:15 metrics collector thread started
+2025-10-21 21:35:15 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:35:16 Tue Oct 21 21:35:16 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-21 21:35:16 ...gracefully killing workers...
+2025-10-21 21:35:16 Gracefully killing worker 1 (pid: 12)...
+2025-10-21 21:35:24 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:35:23 2025] ***
+2025-10-21 21:35:24 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:35:24 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:35:24 nodename: blue-liveweb3
+2025-10-21 21:35:24 machine: x86_64
+2025-10-21 21:35:24 clock source: unix
+2025-10-21 21:35:24 pcre jit disabled
+2025-10-21 21:35:24 detected number of CPU cores: 4
+2025-10-21 21:35:24 current working directory: /home/BlackRosesS2
+2025-10-21 21:35:24 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:35:24 *** dumping internal routing table ***
+2025-10-21 21:35:24 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:35:24 *** end of the internal routing table ***
+2025-10-21 21:35:24 chdir() to /home/BlackRosesS2/
+2025-10-21 21:35:24 your processes number limit is 256
+2025-10-21 21:35:24 your memory page size is 4096 bytes
+2025-10-21 21:35:24 detected max file descriptor number: 123456
+2025-10-21 21:35:24 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:35:24 1516 entry found
+2025-10-21 21:35:24 lock engine: pthread robust mutexes
+2025-10-21 21:35:24 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:35:24 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:35:24 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:35:24 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:35:24 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:35:24 Python main interpreter initialized at 0x71218de7fab0
+2025-10-21 21:35:24 python threads support enabled
+2025-10-21 21:35:24 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:35:24 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:35:24 setting request body buffering size to 65536 bytes
+2025-10-21 21:35:24 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:35:24 *** Operational MODE: single process ***
+2025-10-21 21:35:24 initialized 38 metrics
+2025-10-21 21:35:24 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x71218de7fab0 pid: 1 (default app)
+2025-10-21 21:35:24 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:35:24 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:35:24 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:35:24 metrics collector thread started
+2025-10-21 21:35:24 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:35:27 announcing my loyalty to the Emperor...
+2025-10-21 21:38:45 Tue Oct 21 21:38:45 2025 - received message 0 from emperor
+2025-10-21 21:38:45 SIGINT/SIGTERM received...killing workers...
+2025-10-21 21:38:46 worker 1 buried after 1 seconds
+2025-10-21 21:38:46 goodbye to uWSGI.
+2025-10-21 21:38:46 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-21 21:38:51 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:38:50 2025] ***
+2025-10-21 21:38:51 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:38:51 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:38:51 nodename: blue-liveweb3
+2025-10-21 21:38:51 machine: x86_64
+2025-10-21 21:38:51 clock source: unix
+2025-10-21 21:38:51 pcre jit disabled
+2025-10-21 21:38:51 detected number of CPU cores: 4
+2025-10-21 21:38:51 current working directory: /home/BlackRosesS2
+2025-10-21 21:38:51 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:38:51 *** dumping internal routing table ***
+2025-10-21 21:38:51 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:38:51 *** end of the internal routing table ***
+2025-10-21 21:38:51 chdir() to /home/BlackRosesS2/
+2025-10-21 21:38:51 your processes number limit is 256
+2025-10-21 21:38:51 your memory page size is 4096 bytes
+2025-10-21 21:38:51 detected max file descriptor number: 123456
+2025-10-21 21:38:51 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:38:51 1516 entry found
+2025-10-21 21:38:51 lock engine: pthread robust mutexes
+2025-10-21 21:38:51 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:38:51 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:38:51 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:38:51 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:38:51 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:38:51 Python main interpreter initialized at 0x7a4c38551ab0
+2025-10-21 21:38:51 python threads support enabled
+2025-10-21 21:38:51 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:38:51 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:38:51 setting request body buffering size to 65536 bytes
+2025-10-21 21:38:51 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:38:51 *** Operational MODE: single process ***
+2025-10-21 21:38:51 initialized 38 metrics
+2025-10-21 21:38:51 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7a4c38551ab0 pid: 1 (default app)
+2025-10-21 21:38:51 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:38:51 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:38:51 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:38:51 metrics collector thread started
+2025-10-21 21:38:51 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:38:51 announcing my loyalty to the Emperor...
+2025-10-21 21:39:36 Tue Oct 21 21:39:36 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 21:39:36 ...gracefully killing workers...
+2025-10-21 21:39:36 Gracefully killing worker 1 (pid: 2)...
+2025-10-21 21:39:39 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:39:37 2025] ***
+2025-10-21 21:39:39 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:39:39 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:39:39 nodename: blue-liveweb3
+2025-10-21 21:39:39 machine: x86_64
+2025-10-21 21:39:39 clock source: unix
+2025-10-21 21:39:39 pcre jit disabled
+2025-10-21 21:39:39 detected number of CPU cores: 4
+2025-10-21 21:39:39 current working directory: /home/BlackRosesS2
+2025-10-21 21:39:39 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:39:39 *** dumping internal routing table ***
+2025-10-21 21:39:39 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:39:39 *** end of the internal routing table ***
+2025-10-21 21:39:39 chdir() to /home/BlackRosesS2/
+2025-10-21 21:39:39 your processes number limit is 256
+2025-10-21 21:39:39 your memory page size is 4096 bytes
+2025-10-21 21:39:39 detected max file descriptor number: 123456
+2025-10-21 21:39:39 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:39:39 1516 entry found
+2025-10-21 21:39:39 lock engine: pthread robust mutexes
+2025-10-21 21:39:39 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:39:39 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-21 21:39:39 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:39:39 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:39:39 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:39:39 Python main interpreter initialized at 0x7a5e5fce7ab0
+2025-10-21 21:39:39 python threads support enabled
+2025-10-21 21:39:39 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:39:39 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:39:39 setting request body buffering size to 65536 bytes
+2025-10-21 21:39:39 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:39:39 *** Operational MODE: single process ***
+2025-10-21 21:39:39 initialized 38 metrics
+2025-10-21 21:39:39 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x7a5e5fce7ab0 pid: 1 (default app)
+2025-10-21 21:39:39 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:39:39 spawned uWSGI master process (pid: 1)
+2025-10-21 21:39:39 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-21 21:39:39 metrics collector thread started
+2025-10-21 21:39:39 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:40:19 Tue Oct 21 21:40:19 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-21 21:40:19 ...gracefully killing workers...
+2025-10-21 21:40:19 Gracefully killing worker 1 (pid: 7)...
+2025-10-21 21:40:26 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:40:25 2025] ***
+2025-10-21 21:40:26 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:40:26 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:40:26 nodename: blue-liveweb3
+2025-10-21 21:40:26 machine: x86_64
+2025-10-21 21:40:26 clock source: unix
+2025-10-21 21:40:26 pcre jit disabled
+2025-10-21 21:40:26 detected number of CPU cores: 4
+2025-10-21 21:40:26 current working directory: /home/BlackRosesS2
+2025-10-21 21:40:26 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:40:26 *** dumping internal routing table ***
+2025-10-21 21:40:26 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:40:26 *** end of the internal routing table ***
+2025-10-21 21:40:26 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 21:40:26 your processes number limit is 256
+2025-10-21 21:40:26 your memory page size is 4096 bytes
+2025-10-21 21:40:26 detected max file descriptor number: 123456
+2025-10-21 21:40:26 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:40:26 1516 entry found
+2025-10-21 21:40:26 lock engine: pthread robust mutexes
+2025-10-21 21:40:26 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:40:26 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:40:26 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:40:26 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:40:26 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:40:26 Python main interpreter initialized at 0x79ac48110ab0
+2025-10-21 21:40:26 python threads support enabled
+2025-10-21 21:40:26 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:40:26 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:40:26 setting request body buffering size to 65536 bytes
+2025-10-21 21:40:26 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:40:26 *** Operational MODE: single process ***
+2025-10-21 21:40:26 initialized 38 metrics
+2025-10-21 21:40:26 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x79ac48110ab0 pid: 1 (default app)
+2025-10-21 21:40:26 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:40:26 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:40:26 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:40:26 metrics collector thread started
+2025-10-21 21:40:26 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:40:29 announcing my loyalty to the Emperor...
+2025-10-21 21:46:17 Tue Oct 21 21:46:17 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 21:46:17 ...gracefully killing workers...
+2025-10-21 21:46:17 Gracefully killing worker 1 (pid: 2)...
+2025-10-21 21:46:19 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:46:18 2025] ***
+2025-10-21 21:46:19 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:46:19 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:46:19 nodename: blue-liveweb3
+2025-10-21 21:46:19 machine: x86_64
+2025-10-21 21:46:19 clock source: unix
+2025-10-21 21:46:19 pcre jit disabled
+2025-10-21 21:46:19 detected number of CPU cores: 4
+2025-10-21 21:46:19 current working directory: /home/BlackRosesS2
+2025-10-21 21:46:19 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:46:19 *** dumping internal routing table ***
+2025-10-21 21:46:19 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:46:19 *** end of the internal routing table ***
+2025-10-21 21:46:19 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 21:46:19 your processes number limit is 256
+2025-10-21 21:46:19 your memory page size is 4096 bytes
+2025-10-21 21:46:19 detected max file descriptor number: 123456
+2025-10-21 21:46:19 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:46:19 1516 entry found
+2025-10-21 21:46:19 lock engine: pthread robust mutexes
+2025-10-21 21:46:19 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:46:19 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-21 21:46:19 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:46:19 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:46:19 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:46:19 Python main interpreter initialized at 0x7bdb92d6dab0
+2025-10-21 21:46:19 python threads support enabled
+2025-10-21 21:46:19 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:46:19 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:46:19 setting request body buffering size to 65536 bytes
+2025-10-21 21:46:19 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:46:19 *** Operational MODE: single process ***
+2025-10-21 21:46:19 initialized 38 metrics
+2025-10-21 21:46:19 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7bdb92d6dab0 pid: 1 (default app)
+2025-10-21 21:46:19 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:46:19 spawned uWSGI master process (pid: 1)
+2025-10-21 21:46:19 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-21 21:46:19 metrics collector thread started
+2025-10-21 21:46:19 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:48:19 Tue Oct 21 21:48:19 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 21:48:19 ...gracefully killing workers...
+2025-10-21 21:48:19 Gracefully killing worker 1 (pid: 7)...
+2025-10-21 21:48:22 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:48:21 2025] ***
+2025-10-21 21:48:22 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:48:22 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:48:22 nodename: blue-liveweb3
+2025-10-21 21:48:22 machine: x86_64
+2025-10-21 21:48:22 clock source: unix
+2025-10-21 21:48:22 pcre jit disabled
+2025-10-21 21:48:22 detected number of CPU cores: 4
+2025-10-21 21:48:22 current working directory: /home/BlackRosesS2
+2025-10-21 21:48:22 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:48:22 *** dumping internal routing table ***
+2025-10-21 21:48:22 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:48:22 *** end of the internal routing table ***
+2025-10-21 21:48:22 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 21:48:22 your processes number limit is 256
+2025-10-21 21:48:22 your memory page size is 4096 bytes
+2025-10-21 21:48:22 detected max file descriptor number: 123456
+2025-10-21 21:48:22 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:48:22 1516 entry found
+2025-10-21 21:48:22 lock engine: pthread robust mutexes
+2025-10-21 21:48:22 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:48:22 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 7
+2025-10-21 21:48:22 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:48:22 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:48:22 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:48:22 Python main interpreter initialized at 0x72d2bf842ab0
+2025-10-21 21:48:22 python threads support enabled
+2025-10-21 21:48:22 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:48:22 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:48:22 setting request body buffering size to 65536 bytes
+2025-10-21 21:48:22 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:48:22 *** Operational MODE: single process ***
+2025-10-21 21:48:22 initialized 38 metrics
+2025-10-21 21:48:22 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x72d2bf842ab0 pid: 1 (default app)
+2025-10-21 21:48:22 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:48:22 spawned uWSGI master process (pid: 1)
+2025-10-21 21:48:22 spawned uWSGI worker 1 (pid: 12, cores: 1)
+2025-10-21 21:48:22 metrics collector thread started
+2025-10-21 21:48:22 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:48:26 Tue Oct 21 21:48:26 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-21 21:48:26 ...gracefully killing workers...
+2025-10-21 21:48:26 Gracefully killing worker 1 (pid: 12)...
+2025-10-21 21:48:33 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 21:48:31 2025] ***
+2025-10-21 21:48:33 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 21:48:33 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 21:48:33 nodename: blue-liveweb3
+2025-10-21 21:48:33 machine: x86_64
+2025-10-21 21:48:33 clock source: unix
+2025-10-21 21:48:33 pcre jit disabled
+2025-10-21 21:48:33 detected number of CPU cores: 4
+2025-10-21 21:48:33 current working directory: /home/BlackRosesS2
+2025-10-21 21:48:33 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 21:48:33 *** dumping internal routing table ***
+2025-10-21 21:48:33 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 21:48:33 *** end of the internal routing table ***
+2025-10-21 21:48:33 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 21:48:33 your processes number limit is 256
+2025-10-21 21:48:33 your memory page size is 4096 bytes
+2025-10-21 21:48:33 detected max file descriptor number: 123456
+2025-10-21 21:48:33 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 21:48:33 1516 entry found
+2025-10-21 21:48:33 lock engine: pthread robust mutexes
+2025-10-21 21:48:33 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 21:48:33 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 21:48:33 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 21:48:33 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:48:33 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 21:48:33 Python main interpreter initialized at 0x739920a1fab0
+2025-10-21 21:48:33 python threads support enabled
+2025-10-21 21:48:33 your server socket listen backlog is limited to 100 connections
+2025-10-21 21:48:33 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 21:48:33 setting request body buffering size to 65536 bytes
+2025-10-21 21:48:33 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 21:48:33 *** Operational MODE: single process ***
+2025-10-21 21:48:33 initialized 38 metrics
+2025-10-21 21:48:33 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x739920a1fab0 pid: 1 (default app)
+2025-10-21 21:48:33 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 21:48:33 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 21:48:33 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 21:48:33 metrics collector thread started
+2025-10-21 21:48:33 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 21:48:33 announcing my loyalty to the Emperor...
+2025-10-21 22:04:04 Tue Oct 21 22:04:04 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 22:04:04 ...gracefully killing workers...
+2025-10-21 22:04:04 Gracefully killing worker 1 (pid: 2)...
+2025-10-21 22:04:05 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:04:05 2025] ***
+2025-10-21 22:04:05 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:04:05 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:04:05 nodename: blue-liveweb3
+2025-10-21 22:04:05 machine: x86_64
+2025-10-21 22:04:05 clock source: unix
+2025-10-21 22:04:05 pcre jit disabled
+2025-10-21 22:04:05 detected number of CPU cores: 4
+2025-10-21 22:04:05 current working directory: /home/BlackRosesS2
+2025-10-21 22:04:05 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:04:05 *** dumping internal routing table ***
+2025-10-21 22:04:05 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:04:05 *** end of the internal routing table ***
+2025-10-21 22:04:05 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:04:05 your processes number limit is 256
+2025-10-21 22:04:05 your memory page size is 4096 bytes
+2025-10-21 22:04:05 detected max file descriptor number: 123456
+2025-10-21 22:04:05 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:04:05 1516 entry found
+2025-10-21 22:04:05 lock engine: pthread robust mutexes
+2025-10-21 22:04:05 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:04:05 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-21 22:04:05 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:04:05 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:04:05 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:04:05 Python main interpreter initialized at 0x74c50f0bcab0
+2025-10-21 22:04:05 python threads support enabled
+2025-10-21 22:04:05 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:04:05 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:04:05 setting request body buffering size to 65536 bytes
+2025-10-21 22:04:05 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:04:05 *** Operational MODE: single process ***
+2025-10-21 22:04:05 initialized 38 metrics
+2025-10-21 22:04:05 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x74c50f0bcab0 pid: 1 (default app)
+2025-10-21 22:04:05 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:04:05 spawned uWSGI master process (pid: 1)
+2025-10-21 22:04:05 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-21 22:04:05 metrics collector thread started
+2025-10-21 22:04:05 unable to stat() /etc/uwsgi/blackrosess2.pythonanywhere.com.ini, events will be triggered as soon as the file is created
+2025-10-21 22:04:05 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:04:21 Tue Oct 21 22:04:21 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-21 22:04:21 ...gracefully killing workers...
+2025-10-21 22:04:21 Gracefully killing worker 1 (pid: 7)...
+2025-10-21 22:04:23 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:04:23 2025] ***
+2025-10-21 22:04:23 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:04:23 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:04:23 nodename: blue-liveweb3
+2025-10-21 22:04:23 machine: x86_64
+2025-10-21 22:04:23 clock source: unix
+2025-10-21 22:04:23 pcre jit disabled
+2025-10-21 22:04:23 detected number of CPU cores: 4
+2025-10-21 22:04:23 current working directory: /home/BlackRosesS2
+2025-10-21 22:04:23 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:04:23 *** dumping internal routing table ***
+2025-10-21 22:04:23 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:04:23 *** end of the internal routing table ***
+2025-10-21 22:04:23 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:04:23 your processes number limit is 256
+2025-10-21 22:04:23 your memory page size is 4096 bytes
+2025-10-21 22:04:23 detected max file descriptor number: 123456
+2025-10-21 22:04:23 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:04:23 1516 entry found
+2025-10-21 22:04:23 lock engine: pthread robust mutexes
+2025-10-21 22:04:23 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:04:23 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 7
+2025-10-21 22:04:23 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:04:23 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:04:23 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:04:23 Python main interpreter initialized at 0x7b62a063eab0
+2025-10-21 22:04:23 python threads support enabled
+2025-10-21 22:04:23 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:04:23 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:04:23 setting request body buffering size to 65536 bytes
+2025-10-21 22:04:23 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:04:23 *** Operational MODE: single process ***
+2025-10-21 22:04:23 initialized 38 metrics
+2025-10-21 22:04:23 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7b62a063eab0 pid: 1 (default app)
+2025-10-21 22:04:23 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:04:23 spawned uWSGI master process (pid: 1)
+2025-10-21 22:04:23 spawned uWSGI worker 1 (pid: 12, cores: 1)
+2025-10-21 22:04:23 metrics collector thread started
+2025-10-21 22:04:23 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:04:42 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:04:42 2025] ***
+2025-10-21 22:04:42 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:04:42 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:04:42 nodename: blue-liveweb3
+2025-10-21 22:04:42 machine: x86_64
+2025-10-21 22:04:42 clock source: unix
+2025-10-21 22:04:42 pcre jit disabled
+2025-10-21 22:04:42 detected number of CPU cores: 4
+2025-10-21 22:04:42 current working directory: /home/BlackRosesS2
+2025-10-21 22:04:42 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:04:42 *** dumping internal routing table ***
+2025-10-21 22:04:42 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:04:42 *** end of the internal routing table ***
+2025-10-21 22:04:42 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:04:42 your processes number limit is 256
+2025-10-21 22:04:42 your memory page size is 4096 bytes
+2025-10-21 22:04:42 detected max file descriptor number: 123456
+2025-10-21 22:04:42 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:04:42 1516 entry found
+2025-10-21 22:04:42 lock engine: pthread robust mutexes
+2025-10-21 22:04:42 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:04:42 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 22:04:42 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:04:42 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:04:42 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:04:42 Python main interpreter initialized at 0x7981dc6eeab0
+2025-10-21 22:04:42 python threads support enabled
+2025-10-21 22:04:42 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:04:42 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:04:42 setting request body buffering size to 65536 bytes
+2025-10-21 22:04:42 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:04:42 *** Operational MODE: single process ***
+2025-10-21 22:04:42 initialized 38 metrics
+2025-10-21 22:04:42 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7981dc6eeab0 pid: 1 (default app)
+2025-10-21 22:04:42 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:04:42 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 22:04:42 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 22:04:42 metrics collector thread started
+2025-10-21 22:04:42 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:04:46 announcing my loyalty to the Emperor...
+2025-10-21 22:05:44 Tue Oct 21 22:05:44 2025 - received message 0 from emperor
+2025-10-21 22:05:44 SIGINT/SIGTERM received...killing workers...
+2025-10-21 22:05:45 Tue Oct 21 22:05:45 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-21 22:05:45 ...gracefully killing workers...
+2025-10-21 22:05:45 Gracefully killing worker 1 (pid: 12)...
+2025-10-21 22:05:45 worker 1 buried after 1 seconds
+2025-10-21 22:05:45 goodbye to uWSGI.
+2025-10-21 22:05:45 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-21 22:05:51 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:05:50 2025] ***
+2025-10-21 22:05:51 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:05:51 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:05:51 nodename: blue-liveweb3
+2025-10-21 22:05:51 machine: x86_64
+2025-10-21 22:05:51 clock source: unix
+2025-10-21 22:05:51 pcre jit disabled
+2025-10-21 22:05:51 detected number of CPU cores: 4
+2025-10-21 22:05:51 current working directory: /home/BlackRosesS2
+2025-10-21 22:05:51 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:05:51 *** dumping internal routing table ***
+2025-10-21 22:05:51 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:05:51 *** end of the internal routing table ***
+2025-10-21 22:05:51 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:05:51 your processes number limit is 256
+2025-10-21 22:05:51 your memory page size is 4096 bytes
+2025-10-21 22:05:51 detected max file descriptor number: 123456
+2025-10-21 22:05:51 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:05:51 1516 entry found
+2025-10-21 22:05:51 lock engine: pthread robust mutexes
+2025-10-21 22:05:51 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:05:51 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 22:05:51 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:05:51 PEP 405 virtualenv detected: /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:05:51 Set PythonHome to /home/BlackRosesS2/.cache/pypoetry/virtualenvs/bookstore-cAylJPoO-py3.13
+2025-10-21 22:05:51 Python main interpreter initialized at 0x7424617f5ab0
+2025-10-21 22:05:51 python threads support enabled
+2025-10-21 22:05:51 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:05:51 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:05:51 setting request body buffering size to 65536 bytes
+2025-10-21 22:05:51 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:05:51 *** Operational MODE: single process ***
+2025-10-21 22:05:51 initialized 38 metrics
+2025-10-21 22:05:51 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7424617f5ab0 pid: 1 (default app)
+2025-10-21 22:05:51 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:05:51 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 22:05:51 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 22:05:51 metrics collector thread started
+2025-10-21 22:05:51 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:05:51 announcing my loyalty to the Emperor...
+2025-10-21 22:06:56 Tue Oct 21 22:06:56 2025 - received message 0 from emperor
+2025-10-21 22:06:56 SIGINT/SIGTERM received...killing workers...
+2025-10-21 22:06:57 worker 1 buried after 1 seconds
+2025-10-21 22:06:57 goodbye to uWSGI.
+2025-10-21 22:06:57 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-21 22:07:03 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:07:03 2025] ***
+2025-10-21 22:07:03 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:07:03 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:07:03 nodename: blue-liveweb3
+2025-10-21 22:07:03 machine: x86_64
+2025-10-21 22:07:03 clock source: unix
+2025-10-21 22:07:03 pcre jit disabled
+2025-10-21 22:07:03 detected number of CPU cores: 4
+2025-10-21 22:07:03 current working directory: /home/BlackRosesS2
+2025-10-21 22:07:03 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:07:03 *** dumping internal routing table ***
+2025-10-21 22:07:03 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:07:03 *** end of the internal routing table ***
+2025-10-21 22:07:03 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:07:03 your processes number limit is 256
+2025-10-21 22:07:03 your memory page size is 4096 bytes
+2025-10-21 22:07:03 detected max file descriptor number: 123456
+2025-10-21 22:07:03 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:07:03 1516 entry found
+2025-10-21 22:07:03 lock engine: pthread robust mutexes
+2025-10-21 22:07:03 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:07:03 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 22:07:03 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:07:03 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:07:03 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:07:03 Python main interpreter initialized at 0x7308d5157ab0
+2025-10-21 22:07:03 python threads support enabled
+2025-10-21 22:07:03 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:07:03 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:07:03 setting request body buffering size to 65536 bytes
+2025-10-21 22:07:03 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:07:03 *** Operational MODE: single process ***
+2025-10-21 22:07:03 initialized 38 metrics
+2025-10-21 22:07:03 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7308d5157ab0 pid: 1 (default app)
+2025-10-21 22:07:03 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:07:03 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 22:07:03 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 22:07:03 metrics collector thread started
+2025-10-21 22:07:03 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:07:06 announcing my loyalty to the Emperor...
+2025-10-21 22:08:03 Tue Oct 21 22:08:03 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 22:08:03 ...gracefully killing workers...
+2025-10-21 22:08:03 Gracefully killing worker 1 (pid: 2)...
+2025-10-21 22:08:04 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:08:04 2025] ***
+2025-10-21 22:08:04 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:08:04 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:08:04 nodename: blue-liveweb3
+2025-10-21 22:08:04 machine: x86_64
+2025-10-21 22:08:04 clock source: unix
+2025-10-21 22:08:04 pcre jit disabled
+2025-10-21 22:08:04 detected number of CPU cores: 4
+2025-10-21 22:08:04 current working directory: /home/BlackRosesS2
+2025-10-21 22:08:04 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:08:04 *** dumping internal routing table ***
+2025-10-21 22:08:04 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:08:04 *** end of the internal routing table ***
+2025-10-21 22:08:04 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:08:04 your processes number limit is 256
+2025-10-21 22:08:04 your memory page size is 4096 bytes
+2025-10-21 22:08:04 detected max file descriptor number: 123456
+2025-10-21 22:08:04 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:08:04 1516 entry found
+2025-10-21 22:08:04 lock engine: pthread robust mutexes
+2025-10-21 22:08:04 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:08:04 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-21 22:08:04 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:08:04 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:08:04 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:08:04 Python main interpreter initialized at 0x73b6fe281ab0
+2025-10-21 22:08:04 python threads support enabled
+2025-10-21 22:08:04 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:08:04 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:08:04 setting request body buffering size to 65536 bytes
+2025-10-21 22:08:04 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:08:04 *** Operational MODE: single process ***
+2025-10-21 22:08:04 initialized 38 metrics
+2025-10-21 22:08:04 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x73b6fe281ab0 pid: 1 (default app)
+2025-10-21 22:08:04 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:08:04 spawned uWSGI master process (pid: 1)
+2025-10-21 22:08:04 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-21 22:08:04 metrics collector thread started
+2025-10-21 22:08:04 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:10:35 Tue Oct 21 22:10:35 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-21 22:10:35 ...gracefully killing workers...
+2025-10-21 22:10:35 Gracefully killing worker 1 (pid: 7)...
+2025-10-21 22:10:36 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:10:36 2025] ***
+2025-10-21 22:10:36 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:10:36 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:10:36 nodename: blue-liveweb3
+2025-10-21 22:10:36 machine: x86_64
+2025-10-21 22:10:36 clock source: unix
+2025-10-21 22:10:36 pcre jit disabled
+2025-10-21 22:10:36 detected number of CPU cores: 4
+2025-10-21 22:10:36 current working directory: /home/BlackRosesS2
+2025-10-21 22:10:36 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:10:36 *** dumping internal routing table ***
+2025-10-21 22:10:36 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:10:36 *** end of the internal routing table ***
+2025-10-21 22:10:36 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:10:36 your processes number limit is 256
+2025-10-21 22:10:36 your memory page size is 4096 bytes
+2025-10-21 22:10:36 detected max file descriptor number: 123456
+2025-10-21 22:10:36 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:10:36 1516 entry found
+2025-10-21 22:10:36 lock engine: pthread robust mutexes
+2025-10-21 22:10:36 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:10:36 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 7
+2025-10-21 22:10:36 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:10:36 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:10:36 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:10:36 Python main interpreter initialized at 0x7add97d01ab0
+2025-10-21 22:10:36 python threads support enabled
+2025-10-21 22:10:36 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:10:36 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:10:36 setting request body buffering size to 65536 bytes
+2025-10-21 22:10:36 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:10:36 *** Operational MODE: single process ***
+2025-10-21 22:10:36 initialized 38 metrics
+2025-10-21 22:10:36 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7add97d01ab0 pid: 1 (default app)
+2025-10-21 22:10:36 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:10:36 spawned uWSGI master process (pid: 1)
+2025-10-21 22:10:36 spawned uWSGI worker 1 (pid: 12, cores: 1)
+2025-10-21 22:10:36 metrics collector thread started
+2025-10-21 22:10:36 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:11:57 Tue Oct 21 22:11:57 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-21 22:11:57 ...gracefully killing workers...
+2025-10-21 22:11:57 Gracefully killing worker 1 (pid: 12)...
+2025-10-21 22:12:05 *** Starting uWSGI 2.0.28 (64bit) on [Tue Oct 21 22:12:03 2025] ***
+2025-10-21 22:12:05 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-21 22:12:05 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-21 22:12:05 nodename: blue-liveweb3
+2025-10-21 22:12:05 machine: x86_64
+2025-10-21 22:12:05 clock source: unix
+2025-10-21 22:12:05 pcre jit disabled
+2025-10-21 22:12:05 detected number of CPU cores: 4
+2025-10-21 22:12:05 current working directory: /home/BlackRosesS2
+2025-10-21 22:12:05 detected binary path: /usr/local/bin/uwsgi
+2025-10-21 22:12:05 *** dumping internal routing table ***
+2025-10-21 22:12:05 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-21 22:12:05 *** end of the internal routing table ***
+2025-10-21 22:12:05 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-21 22:12:05 your processes number limit is 256
+2025-10-21 22:12:05 your memory page size is 4096 bytes
+2025-10-21 22:12:05 detected max file descriptor number: 123456
+2025-10-21 22:12:05 building mime-types dictionary from file /etc/mime.types...
+2025-10-21 22:12:05 1516 entry found
+2025-10-21 22:12:05 lock engine: pthread robust mutexes
+2025-10-21 22:12:05 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-21 22:12:05 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-21 22:12:05 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-21 22:12:05 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:12:05 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-21 22:12:05 Python main interpreter initialized at 0x744b77c95ab0
+2025-10-21 22:12:05 python threads support enabled
+2025-10-21 22:12:05 your server socket listen backlog is limited to 100 connections
+2025-10-21 22:12:05 your mercy for graceful operations on workers is 60 seconds
+2025-10-21 22:12:05 setting request body buffering size to 65536 bytes
+2025-10-21 22:12:05 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-21 22:12:05 *** Operational MODE: single process ***
+2025-10-21 22:12:05 initialized 38 metrics
+2025-10-21 22:12:05 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x744b77c95ab0 pid: 1 (default app)
+2025-10-21 22:12:05 *** uWSGI is running in multiple interpreter mode ***
+2025-10-21 22:12:05 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-21 22:12:05 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-21 22:12:05 metrics collector thread started
+2025-10-21 22:12:05 spawned 2 offload threads for uWSGI worker 1
+2025-10-21 22:12:08 announcing my loyalty to the Emperor...
+2025-10-23 15:32:47 workers have been inactive for more than 93600 seconds (1761233566-1761139965)
+2025-10-23 15:32:47 cheap mode enabled: waiting for socket connection...
+2025-10-23 16:11:57 Respawned uWSGI worker 1 (new pid: 7)
+2025-10-23 16:11:57 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:11:57 announcing my loyalty to the Emperor...
+2025-10-23 16:34:59 Thu Oct 23 16:34:59 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-23 16:34:59 ...gracefully killing workers...
+2025-10-23 16:34:59 Gracefully killing worker 1 (pid: 7)...
+2025-10-23 16:35:02 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:35:00 2025] ***
+2025-10-23 16:35:02 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:35:02 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:35:02 nodename: blue-liveweb3
+2025-10-23 16:35:02 machine: x86_64
+2025-10-23 16:35:02 clock source: unix
+2025-10-23 16:35:02 pcre jit disabled
+2025-10-23 16:35:02 detected number of CPU cores: 4
+2025-10-23 16:35:02 current working directory: /home/BlackRosesS2
+2025-10-23 16:35:02 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:35:02 *** dumping internal routing table ***
+2025-10-23 16:35:02 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:35:02 *** end of the internal routing table ***
+2025-10-23 16:35:02 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:35:02 your processes number limit is 256
+2025-10-23 16:35:02 your memory page size is 4096 bytes
+2025-10-23 16:35:02 detected max file descriptor number: 123456
+2025-10-23 16:35:02 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:35:02 1516 entry found
+2025-10-23 16:35:02 lock engine: pthread robust mutexes
+2025-10-23 16:35:02 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:35:02 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-23 16:35:02 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:35:02 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:35:02 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:35:02 Python main interpreter initialized at 0x7f0af30c5ab0
+2025-10-23 16:35:02 python threads support enabled
+2025-10-23 16:35:02 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:35:02 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:35:02 setting request body buffering size to 65536 bytes
+2025-10-23 16:35:02 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:35:02 *** Operational MODE: single process ***
+2025-10-23 16:35:02 initialized 38 metrics
+2025-10-23 16:35:02 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x7f0af30c5ab0 pid: 1 (default app)
+2025-10-23 16:35:02 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:35:02 spawned uWSGI master process (pid: 1)
+2025-10-23 16:35:02 spawned uWSGI worker 1 (pid: 10, cores: 1)
+2025-10-23 16:35:02 metrics collector thread started
+2025-10-23 16:35:02 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:36:34 Thu Oct 23 16:36:34 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-23 16:36:34 ...gracefully killing workers...
+2025-10-23 16:36:34 Gracefully killing worker 1 (pid: 10)...
+2025-10-23 16:36:36 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:36:35 2025] ***
+2025-10-23 16:36:36 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:36:36 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:36:36 nodename: blue-liveweb3
+2025-10-23 16:36:36 machine: x86_64
+2025-10-23 16:36:36 clock source: unix
+2025-10-23 16:36:36 pcre jit disabled
+2025-10-23 16:36:36 detected number of CPU cores: 4
+2025-10-23 16:36:36 current working directory: /home/BlackRosesS2
+2025-10-23 16:36:36 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:36:36 *** dumping internal routing table ***
+2025-10-23 16:36:36 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:36:36 *** end of the internal routing table ***
+2025-10-23 16:36:36 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:36:36 your processes number limit is 256
+2025-10-23 16:36:36 your memory page size is 4096 bytes
+2025-10-23 16:36:36 detected max file descriptor number: 123456
+2025-10-23 16:36:36 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:36:36 1516 entry found
+2025-10-23 16:36:36 lock engine: pthread robust mutexes
+2025-10-23 16:36:36 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:36:36 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 7
+2025-10-23 16:36:36 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:36:36 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:36:36 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:36:36 Python main interpreter initialized at 0x7ff8297a6ab0
+2025-10-23 16:36:36 python threads support enabled
+2025-10-23 16:36:36 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:36:36 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:36:36 setting request body buffering size to 65536 bytes
+2025-10-23 16:36:36 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:36:36 *** Operational MODE: single process ***
+2025-10-23 16:36:36 initialized 38 metrics
+2025-10-23 16:36:36 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7ff8297a6ab0 pid: 1 (default app)
+2025-10-23 16:36:36 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:36:36 spawned uWSGI master process (pid: 1)
+2025-10-23 16:36:36 spawned uWSGI worker 1 (pid: 15, cores: 1)
+2025-10-23 16:36:36 metrics collector thread started
+2025-10-23 16:36:36 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:36:39 Thu Oct 23 16:36:39 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-23 16:36:39 ...gracefully killing workers...
+2025-10-23 16:36:39 Gracefully killing worker 1 (pid: 15)...
+2025-10-23 16:36:46 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:36:45 2025] ***
+2025-10-23 16:36:46 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:36:46 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:36:46 nodename: blue-liveweb3
+2025-10-23 16:36:46 machine: x86_64
+2025-10-23 16:36:46 clock source: unix
+2025-10-23 16:36:46 pcre jit disabled
+2025-10-23 16:36:46 detected number of CPU cores: 4
+2025-10-23 16:36:46 current working directory: /home/BlackRosesS2
+2025-10-23 16:36:46 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:36:46 *** dumping internal routing table ***
+2025-10-23 16:36:46 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:36:46 *** end of the internal routing table ***
+2025-10-23 16:36:46 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:36:46 your processes number limit is 256
+2025-10-23 16:36:46 your memory page size is 4096 bytes
+2025-10-23 16:36:46 detected max file descriptor number: 123456
+2025-10-23 16:36:46 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:36:46 1516 entry found
+2025-10-23 16:36:46 lock engine: pthread robust mutexes
+2025-10-23 16:36:46 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:36:46 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:36:46 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:36:46 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:36:46 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:36:46 Python main interpreter initialized at 0x706186003ab0
+2025-10-23 16:36:46 python threads support enabled
+2025-10-23 16:36:46 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:36:46 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:36:46 setting request body buffering size to 65536 bytes
+2025-10-23 16:36:46 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:36:46 *** Operational MODE: single process ***
+2025-10-23 16:36:46 initialized 38 metrics
+2025-10-23 16:36:46 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x706186003ab0 pid: 1 (default app)
+2025-10-23 16:36:46 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:36:46 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:36:46 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:36:46 metrics collector thread started
+2025-10-23 16:36:46 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:36:49 announcing my loyalty to the Emperor...
+2025-10-23 16:37:19 Thu Oct 23 16:37:19 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-23 16:37:19 ...gracefully killing workers...
+2025-10-23 16:37:19 Gracefully killing worker 1 (pid: 2)...
+2025-10-23 16:37:21 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:37:20 2025] ***
+2025-10-23 16:37:21 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:37:21 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:37:21 nodename: blue-liveweb3
+2025-10-23 16:37:21 machine: x86_64
+2025-10-23 16:37:21 clock source: unix
+2025-10-23 16:37:21 pcre jit disabled
+2025-10-23 16:37:21 detected number of CPU cores: 4
+2025-10-23 16:37:21 current working directory: /home/BlackRosesS2
+2025-10-23 16:37:21 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:37:21 *** dumping internal routing table ***
+2025-10-23 16:37:21 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:37:21 *** end of the internal routing table ***
+2025-10-23 16:37:21 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:37:21 your processes number limit is 256
+2025-10-23 16:37:21 your memory page size is 4096 bytes
+2025-10-23 16:37:21 detected max file descriptor number: 123456
+2025-10-23 16:37:21 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:37:21 1516 entry found
+2025-10-23 16:37:21 lock engine: pthread robust mutexes
+2025-10-23 16:37:21 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:37:21 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-23 16:37:21 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:37:21 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:37:21 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:37:21 Python main interpreter initialized at 0x79db16558ab0
+2025-10-23 16:37:21 python threads support enabled
+2025-10-23 16:37:21 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:37:21 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:37:21 setting request body buffering size to 65536 bytes
+2025-10-23 16:37:21 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:37:21 *** Operational MODE: single process ***
+2025-10-23 16:37:21 initialized 38 metrics
+2025-10-23 16:37:21 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x79db16558ab0 pid: 1 (default app)
+2025-10-23 16:37:21 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:37:21 spawned uWSGI master process (pid: 1)
+2025-10-23 16:37:21 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-23 16:37:21 metrics collector thread started
+2025-10-23 16:37:21 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:45:50 Thu Oct 23 16:45:50 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-23 16:45:50 ...gracefully killing workers...
+2025-10-23 16:45:50 Gracefully killing worker 1 (pid: 7)...
+2025-10-23 16:46:00 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:45:58 2025] ***
+2025-10-23 16:46:00 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:46:00 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:46:00 nodename: blue-liveweb3
+2025-10-23 16:46:00 machine: x86_64
+2025-10-23 16:46:00 clock source: unix
+2025-10-23 16:46:00 pcre jit disabled
+2025-10-23 16:46:00 detected number of CPU cores: 4
+2025-10-23 16:46:00 current working directory: /home/BlackRosesS2
+2025-10-23 16:46:00 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:46:00 *** dumping internal routing table ***
+2025-10-23 16:46:00 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:46:00 *** end of the internal routing table ***
+2025-10-23 16:46:00 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:46:00 your processes number limit is 256
+2025-10-23 16:46:00 your memory page size is 4096 bytes
+2025-10-23 16:46:00 detected max file descriptor number: 123456
+2025-10-23 16:46:00 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:46:00 1516 entry found
+2025-10-23 16:46:00 lock engine: pthread robust mutexes
+2025-10-23 16:46:00 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:46:00 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:46:00 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:46:00 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:46:00 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:46:00 Python main interpreter initialized at 0x75b613c3bab0
+2025-10-23 16:46:00 python threads support enabled
+2025-10-23 16:46:00 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:46:00 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:46:00 setting request body buffering size to 65536 bytes
+2025-10-23 16:46:00 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:46:00 *** Operational MODE: single process ***
+2025-10-23 16:46:00 initialized 38 metrics
+2025-10-23 16:46:00 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x75b613c3bab0 pid: 1 (default app)
+2025-10-23 16:46:00 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:46:00 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:46:00 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:46:00 metrics collector thread started
+2025-10-23 16:46:00 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:46:01 announcing my loyalty to the Emperor...
+2025-10-23 16:48:08 Thu Oct 23 16:48:08 2025 - received message 0 from emperor
+2025-10-23 16:48:08 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:48:09 worker 1 buried after 1 seconds
+2025-10-23 16:48:09 goodbye to uWSGI.
+2025-10-23 16:48:09 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:48:18 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:48:17 2025] ***
+2025-10-23 16:48:18 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:48:18 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:48:18 nodename: blue-liveweb3
+2025-10-23 16:48:18 machine: x86_64
+2025-10-23 16:48:18 clock source: unix
+2025-10-23 16:48:18 pcre jit disabled
+2025-10-23 16:48:18 detected number of CPU cores: 4
+2025-10-23 16:48:18 current working directory: /home/BlackRosesS2
+2025-10-23 16:48:18 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:48:18 *** dumping internal routing table ***
+2025-10-23 16:48:18 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:48:18 *** end of the internal routing table ***
+2025-10-23 16:48:18 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:48:18 your processes number limit is 256
+2025-10-23 16:48:18 your memory page size is 4096 bytes
+2025-10-23 16:48:18 detected max file descriptor number: 123456
+2025-10-23 16:48:18 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:48:18 1516 entry found
+2025-10-23 16:48:18 lock engine: pthread robust mutexes
+2025-10-23 16:48:18 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:48:18 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:48:18 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:48:18 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:48:18 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:48:18 Python main interpreter initialized at 0x7eb2b20cfab0
+2025-10-23 16:48:18 python threads support enabled
+2025-10-23 16:48:18 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:48:18 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:48:18 setting request body buffering size to 65536 bytes
+2025-10-23 16:48:18 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:48:18 *** Operational MODE: single process ***
+2025-10-23 16:48:18 initialized 38 metrics
+2025-10-23 16:48:18 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7eb2b20cfab0 pid: 1 (default app)
+2025-10-23 16:48:18 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:48:18 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:48:18 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:48:18 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:48:18 metrics collector thread started
+2025-10-23 16:48:21 announcing my loyalty to the Emperor...
+2025-10-23 16:48:58 Thu Oct 23 16:48:58 2025 - received message 0 from emperor
+2025-10-23 16:48:58 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:48:59 worker 1 buried after 1 seconds
+2025-10-23 16:48:59 goodbye to uWSGI.
+2025-10-23 16:48:59 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:49:06 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:49:05 2025] ***
+2025-10-23 16:49:06 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:49:06 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:49:06 nodename: blue-liveweb3
+2025-10-23 16:49:06 machine: x86_64
+2025-10-23 16:49:06 clock source: unix
+2025-10-23 16:49:06 pcre jit disabled
+2025-10-23 16:49:06 detected number of CPU cores: 4
+2025-10-23 16:49:06 current working directory: /home/BlackRosesS2
+2025-10-23 16:49:06 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:49:06 *** dumping internal routing table ***
+2025-10-23 16:49:06 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:49:06 *** end of the internal routing table ***
+2025-10-23 16:49:06 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:49:06 your processes number limit is 256
+2025-10-23 16:49:06 your memory page size is 4096 bytes
+2025-10-23 16:49:06 detected max file descriptor number: 123456
+2025-10-23 16:49:06 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:49:06 1516 entry found
+2025-10-23 16:49:06 lock engine: pthread robust mutexes
+2025-10-23 16:49:06 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:49:06 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:49:06 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:49:06 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:49:06 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:49:06 Python main interpreter initialized at 0x7bc0f55d7ab0
+2025-10-23 16:49:06 python threads support enabled
+2025-10-23 16:49:06 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:49:06 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:49:06 setting request body buffering size to 65536 bytes
+2025-10-23 16:49:06 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:49:06 *** Operational MODE: single process ***
+2025-10-23 16:49:06 initialized 38 metrics
+2025-10-23 16:49:06 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7bc0f55d7ab0 pid: 1 (default app)
+2025-10-23 16:49:06 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:49:06 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:49:06 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:49:06 metrics collector thread started
+2025-10-23 16:49:06 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:49:09 announcing my loyalty to the Emperor...
+2025-10-23 16:54:02 Thu Oct 23 16:54:02 2025 - received message 0 from emperor
+2025-10-23 16:54:02 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:54:03 worker 1 buried after 1 seconds
+2025-10-23 16:54:03 goodbye to uWSGI.
+2025-10-23 16:54:03 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:54:11 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:54:11 2025] ***
+2025-10-23 16:54:11 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:54:11 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:54:11 nodename: blue-liveweb3
+2025-10-23 16:54:11 machine: x86_64
+2025-10-23 16:54:11 clock source: unix
+2025-10-23 16:54:11 pcre jit disabled
+2025-10-23 16:54:11 detected number of CPU cores: 4
+2025-10-23 16:54:11 current working directory: /home/BlackRosesS2
+2025-10-23 16:54:11 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:54:11 *** dumping internal routing table ***
+2025-10-23 16:54:11 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:54:11 *** end of the internal routing table ***
+2025-10-23 16:54:11 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:54:11 your processes number limit is 256
+2025-10-23 16:54:11 your memory page size is 4096 bytes
+2025-10-23 16:54:11 detected max file descriptor number: 123456
+2025-10-23 16:54:11 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:54:11 1516 entry found
+2025-10-23 16:54:11 lock engine: pthread robust mutexes
+2025-10-23 16:54:11 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:54:11 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:54:11 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:54:11 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:54:11 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:54:11 Python main interpreter initialized at 0x78c322892ab0
+2025-10-23 16:54:11 python threads support enabled
+2025-10-23 16:54:11 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:54:11 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:54:11 setting request body buffering size to 65536 bytes
+2025-10-23 16:54:11 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:54:11 *** Operational MODE: single process ***
+2025-10-23 16:54:11 initialized 38 metrics
+2025-10-23 16:54:11 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x78c322892ab0 pid: 1 (default app)
+2025-10-23 16:54:11 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:54:11 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:54:11 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:54:11 metrics collector thread started
+2025-10-23 16:54:11 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:54:13 announcing my loyalty to the Emperor...
+2025-10-23 16:54:35 Thu Oct 23 16:54:35 2025 - received message 0 from emperor
+2025-10-23 16:54:35 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:54:36 worker 1 buried after 1 seconds
+2025-10-23 16:54:36 goodbye to uWSGI.
+2025-10-23 16:54:36 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:54:41 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:54:41 2025] ***
+2025-10-23 16:54:41 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:54:41 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:54:41 nodename: blue-liveweb3
+2025-10-23 16:54:41 machine: x86_64
+2025-10-23 16:54:41 clock source: unix
+2025-10-23 16:54:41 pcre jit disabled
+2025-10-23 16:54:41 detected number of CPU cores: 4
+2025-10-23 16:54:41 current working directory: /home/BlackRosesS2
+2025-10-23 16:54:41 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:54:41 *** dumping internal routing table ***
+2025-10-23 16:54:41 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:54:41 *** end of the internal routing table ***
+2025-10-23 16:54:41 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:54:41 your processes number limit is 256
+2025-10-23 16:54:41 your memory page size is 4096 bytes
+2025-10-23 16:54:41 detected max file descriptor number: 123456
+2025-10-23 16:54:41 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:54:41 1516 entry found
+2025-10-23 16:54:41 lock engine: pthread robust mutexes
+2025-10-23 16:54:41 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:54:41 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:54:41 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:54:41 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:54:41 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:54:41 Python main interpreter initialized at 0x74fd554daab0
+2025-10-23 16:54:41 python threads support enabled
+2025-10-23 16:54:41 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:54:41 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:54:41 setting request body buffering size to 65536 bytes
+2025-10-23 16:54:41 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:54:41 *** Operational MODE: single process ***
+2025-10-23 16:54:41 initialized 38 metrics
+2025-10-23 16:54:41 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x74fd554daab0 pid: 1 (default app)
+2025-10-23 16:54:41 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:54:41 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:54:41 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:54:41 metrics collector thread started
+2025-10-23 16:54:41 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:54:45 announcing my loyalty to the Emperor...
+2025-10-23 16:55:34 Thu Oct 23 16:55:34 2025 - received message 0 from emperor
+2025-10-23 16:55:34 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:55:35 worker 1 buried after 1 seconds
+2025-10-23 16:55:35 goodbye to uWSGI.
+2025-10-23 16:55:35 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:55:42 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:55:41 2025] ***
+2025-10-23 16:55:42 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:55:42 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:55:42 nodename: blue-liveweb3
+2025-10-23 16:55:42 machine: x86_64
+2025-10-23 16:55:42 clock source: unix
+2025-10-23 16:55:42 pcre jit disabled
+2025-10-23 16:55:42 detected number of CPU cores: 4
+2025-10-23 16:55:42 current working directory: /home/BlackRosesS2
+2025-10-23 16:55:42 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:55:42 *** dumping internal routing table ***
+2025-10-23 16:55:42 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:55:42 *** end of the internal routing table ***
+2025-10-23 16:55:42 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:55:42 your processes number limit is 256
+2025-10-23 16:55:42 your memory page size is 4096 bytes
+2025-10-23 16:55:42 detected max file descriptor number: 123456
+2025-10-23 16:55:42 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:55:42 1516 entry found
+2025-10-23 16:55:42 lock engine: pthread robust mutexes
+2025-10-23 16:55:42 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:55:42 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:55:42 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:55:42 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:55:42 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:55:42 Python main interpreter initialized at 0x701c8d508ab0
+2025-10-23 16:55:42 python threads support enabled
+2025-10-23 16:55:42 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:55:42 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:55:42 setting request body buffering size to 65536 bytes
+2025-10-23 16:55:42 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:55:42 *** Operational MODE: single process ***
+2025-10-23 16:55:42 initialized 38 metrics
+2025-10-23 16:55:42 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x701c8d508ab0 pid: 1 (default app)
+2025-10-23 16:55:42 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:55:42 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:55:42 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:55:42 metrics collector thread started
+2025-10-23 16:55:42 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:55:44 announcing my loyalty to the Emperor...
+2025-10-23 16:58:20 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:58:20 2025] ***
+2025-10-23 16:58:20 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:58:20 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:58:20 nodename: blue-liveweb3
+2025-10-23 16:58:20 machine: x86_64
+2025-10-23 16:58:20 clock source: unix
+2025-10-23 16:58:20 pcre jit disabled
+2025-10-23 16:58:20 detected number of CPU cores: 4
+2025-10-23 16:58:20 current working directory: /home/BlackRosesS2
+2025-10-23 16:58:20 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:58:20 *** dumping internal routing table ***
+2025-10-23 16:58:20 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:58:20 *** end of the internal routing table ***
+2025-10-23 16:58:20 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:58:20 your processes number limit is 256
+2025-10-23 16:58:20 your memory page size is 4096 bytes
+2025-10-23 16:58:20 detected max file descriptor number: 123456
+2025-10-23 16:58:20 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:58:20 1516 entry found
+2025-10-23 16:58:20 lock engine: pthread robust mutexes
+2025-10-23 16:58:20 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:58:29 worker 1 buried after 1 seconds
+2025-10-23 16:58:29 goodbye to uWSGI.
+2025-10-23 16:58:29 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:58:34 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:58:34 1516 entry found
+2025-10-23 16:58:34 lock engine: pthread robust mutexes
+2025-10-23 16:58:34 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:58:34 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:58:34 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:58:34 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:58:34 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:58:34 Python main interpreter initialized at 0x7d366aa1bab0
+2025-10-23 16:58:34 python threads support enabled
+2025-10-23 16:58:34 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:58:34 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:58:34 setting request body buffering size to 65536 bytes
+2025-10-23 16:58:34 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:58:34 *** Operational MODE: single process ***
+2025-10-23 16:58:34 initialized 38 metrics
+2025-10-23 16:58:34 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7d366aa1bab0 pid: 1 (default app)
+2025-10-23 16:58:34 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:58:34 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:58:34 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:58:38 announcing my loyalty to the Emperor...
+2025-10-23 16:59:09 Thu Oct 23 16:59:09 2025 - received message 0 from emperor
+2025-10-23 16:59:09 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:59:19 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:59:19 2025] ***
+2025-10-23 16:59:19 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:59:19 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:59:19 nodename: blue-liveweb3
+2025-10-23 16:59:19 machine: x86_64
+2025-10-23 16:59:19 clock source: unix
+2025-10-23 16:59:19 *** dumping internal routing table ***
+2025-10-23 16:59:19 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:59:19 *** end of the internal routing table ***
+2025-10-23 16:59:19 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:59:19 your processes number limit is 256
+2025-10-23 16:59:19 your memory page size is 4096 bytes
+2025-10-23 16:59:19 detected max file descriptor number: 123456
+2025-10-23 16:59:19 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 16:58:11 Thu Oct 23 16:58:11 2025 - received message 0 from emperor
+2025-10-23 16:58:11 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:58:12 worker 1 buried after 1 seconds
+2025-10-23 16:58:12 goodbye to uWSGI.
+2025-10-23 16:58:12 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 17:00:12 Thu Oct 23 17:00:12 2025 - SIGPIPE: writing to a closed pipe/socket/fd (probably the client disconnected) on request /hello (ip 10.0.4.218) !!!
+2025-10-23 17:00:12 Thu Oct 23 17:00:12 2025 - uwsgi_response_writev_headers_and_body_do(): Broken pipe [core/writer.c line 306] during GET /hello (10.0.4.218)
+2025-10-23 17:00:12 OSError: write error
+2025-10-23 16:58:20 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:58:20 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:58:20 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:58:21 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:58:21 Python main interpreter initialized at 0x766934a52ab0
+2025-10-23 16:58:21 python threads support enabled
+2025-10-23 16:58:21 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:58:21 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:58:21 setting request body buffering size to 65536 bytes
+2025-10-23 16:58:21 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:58:21 *** Operational MODE: single process ***
+2025-10-23 16:58:21 initialized 38 metrics
+2025-10-23 16:58:21 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x766934a52ab0 pid: 1 (default app)
+2025-10-23 16:58:21 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:58:21 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:58:21 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:58:21 metrics collector thread started
+2025-10-23 16:58:21 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:58:24 announcing my loyalty to the Emperor...
+2025-10-23 16:58:28 Thu Oct 23 16:58:28 2025 - received message 0 from emperor
+2025-10-23 16:58:28 SIGINT/SIGTERM received...killing workers...
+2025-10-23 16:58:34 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 16:58:34 2025] ***
+2025-10-23 16:58:34 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 16:58:34 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 16:58:34 nodename: blue-liveweb3
+2025-10-23 16:58:34 machine: x86_64
+2025-10-23 16:58:34 clock source: unix
+2025-10-23 16:58:34 pcre jit disabled
+2025-10-23 16:58:34 detected number of CPU cores: 4
+2025-10-23 16:58:34 current working directory: /home/BlackRosesS2
+2025-10-23 16:58:34 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 16:58:34 *** dumping internal routing table ***
+2025-10-23 16:58:34 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 16:58:34 *** end of the internal routing table ***
+2025-10-23 16:58:34 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 16:58:34 your processes number limit is 256
+2025-10-23 16:58:34 your memory page size is 4096 bytes
+2025-10-23 16:58:34 detected max file descriptor number: 123456
+2025-10-23 16:58:34 metrics collector thread started
+2025-10-23 16:58:34 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:02:17 Thu Oct 23 17:02:17 2025 - received message 0 from emperor
+2025-10-23 17:02:17 SIGINT/SIGTERM received...killing workers...
+2025-10-23 17:02:18 worker 1 buried after 1 seconds
+2025-10-23 17:02:18 goodbye to uWSGI.
+2025-10-23 17:02:18 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 17:02:25 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:02:23 2025] ***
+2025-10-23 17:02:25 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:02:25 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:02:25 nodename: blue-liveweb3
+2025-10-23 17:02:25 machine: x86_64
+2025-10-23 17:02:25 clock source: unix
+2025-10-23 17:02:25 pcre jit disabled
+2025-10-23 17:02:25 detected number of CPU cores: 4
+2025-10-23 17:02:25 current working directory: /home/BlackRosesS2
+2025-10-23 17:02:25 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:02:25 *** dumping internal routing table ***
+2025-10-23 17:02:25 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:02:25 *** end of the internal routing table ***
+2025-10-23 17:02:25 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:02:25 your processes number limit is 256
+2025-10-23 17:02:25 your memory page size is 4096 bytes
+2025-10-23 17:02:25 detected max file descriptor number: 123456
+2025-10-23 17:02:25 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:02:25 1516 entry found
+2025-10-23 17:02:25 lock engine: pthread robust mutexes
+2025-10-23 17:02:25 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:02:25 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 17:02:25 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:02:25 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:02:25 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:02:25 Python main interpreter initialized at 0x777007651ab0
+2025-10-23 17:02:25 python threads support enabled
+2025-10-23 17:02:25 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:02:25 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:02:25 setting request body buffering size to 65536 bytes
+2025-10-23 17:02:25 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:02:25 *** Operational MODE: single process ***
+2025-10-23 17:02:25 initialized 38 metrics
+2025-10-23 17:02:25 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x777007651ab0 pid: 1 (default app)
+2025-10-23 17:02:25 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:02:25 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 17:02:25 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 17:02:25 metrics collector thread started
+2025-10-23 17:02:25 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:02:27 announcing my loyalty to the Emperor...
+2025-10-23 16:59:10 worker 1 buried after 1 seconds
+2025-10-23 16:59:10 goodbye to uWSGI.
+2025-10-23 16:59:10 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 16:59:19 1516 entry found
+2025-10-23 16:59:19 lock engine: pthread robust mutexes
+2025-10-23 16:59:19 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 16:59:19 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 16:59:19 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 16:59:19 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:59:19 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 16:59:19 Python main interpreter initialized at 0x77565ea2dab0
+2025-10-23 16:59:19 python threads support enabled
+2025-10-23 16:59:19 your server socket listen backlog is limited to 100 connections
+2025-10-23 16:59:19 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 16:59:19 setting request body buffering size to 65536 bytes
+2025-10-23 16:59:19 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 16:59:19 *** Operational MODE: single process ***
+2025-10-23 16:59:19 initialized 38 metrics
+2025-10-23 16:59:19 WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x77565ea2dab0 pid: 1 (default app)
+2025-10-23 16:59:19 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 16:59:19 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 16:59:19 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 16:59:19 metrics collector thread started
+2025-10-23 16:59:19 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 16:59:22 announcing my loyalty to the Emperor...
+2025-10-23 17:02:57 Thu Oct 23 17:02:57 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-23 17:02:57 ...gracefully killing workers...
+2025-10-23 17:02:57 Gracefully killing worker 1 (pid: 2)...
+2025-10-23 17:02:59 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:02:58 2025] ***
+2025-10-23 17:02:59 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:02:59 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:02:59 nodename: blue-liveweb3
+2025-10-23 17:02:59 machine: x86_64
+2025-10-23 17:02:59 clock source: unix
+2025-10-23 17:02:59 pcre jit disabled
+2025-10-23 17:02:59 detected number of CPU cores: 4
+2025-10-23 17:02:59 current working directory: /home/BlackRosesS2
+2025-10-23 17:02:59 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:02:59 *** dumping internal routing table ***
+2025-10-23 17:02:59 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:02:59 *** end of the internal routing table ***
+2025-10-23 17:02:59 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:02:59 your processes number limit is 256
+2025-10-23 17:02:59 your memory page size is 4096 bytes
+2025-10-23 17:02:59 detected max file descriptor number: 123456
+2025-10-23 17:02:59 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:02:59 1516 entry found
+2025-10-23 17:02:59 lock engine: pthread robust mutexes
+2025-10-23 17:02:59 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:02:59 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-23 17:02:59 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:02:59 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:02:59 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:02:59 Python main interpreter initialized at 0x73edec4e5ab0
+2025-10-23 17:02:59 python threads support enabled
+2025-10-23 17:02:59 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:02:59 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:02:59 setting request body buffering size to 65536 bytes
+2025-10-23 17:02:59 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:02:59 *** Operational MODE: single process ***
+2025-10-23 17:02:59 initialized 38 metrics
+2025-10-23 17:02:59 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x73edec4e5ab0 pid: 1 (default app)
+2025-10-23 17:02:59 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:02:59 spawned uWSGI master process (pid: 1)
+2025-10-23 17:02:59 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-23 17:02:59 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:02:59 metrics collector thread started
+2025-10-23 17:03:29 Thu Oct 23 17:03:29 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-23 17:03:29 ...gracefully killing workers...
+2025-10-23 17:03:29 Gracefully killing worker 1 (pid: 7)...
+2025-10-23 17:03:41 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:03:38 2025] ***
+2025-10-23 17:03:41 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:03:41 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:03:41 nodename: blue-liveweb3
+2025-10-23 17:03:41 machine: x86_64
+2025-10-23 17:03:41 clock source: unix
+2025-10-23 17:03:41 pcre jit disabled
+2025-10-23 17:03:41 detected number of CPU cores: 4
+2025-10-23 17:03:41 current working directory: /home/BlackRosesS2
+2025-10-23 17:03:41 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:03:41 *** dumping internal routing table ***
+2025-10-23 17:03:41 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:03:41 *** end of the internal routing table ***
+2025-10-23 17:03:41 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:03:41 your processes number limit is 256
+2025-10-23 17:03:41 your memory page size is 4096 bytes
+2025-10-23 17:03:41 detected max file descriptor number: 123456
+2025-10-23 17:03:41 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:03:41 1516 entry found
+2025-10-23 17:03:41 lock engine: pthread robust mutexes
+2025-10-23 17:03:41 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:03:41 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 17:03:41 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:03:41 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:03:41 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:03:41 Python main interpreter initialized at 0x7dcd4f59fab0
+2025-10-23 17:03:41 python threads support enabled
+2025-10-23 17:03:41 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:03:41 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:03:41 setting request body buffering size to 65536 bytes
+2025-10-23 17:03:41 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:03:41 *** Operational MODE: single process ***
+2025-10-23 17:03:41 initialized 38 metrics
+2025-10-23 17:03:41 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x7dcd4f59fab0 pid: 1 (default app)
+2025-10-23 17:03:41 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:03:41 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 17:03:41 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 17:03:41 metrics collector thread started
+2025-10-23 17:03:41 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:03:41 announcing my loyalty to the Emperor...
+2025-10-23 17:03:47 Thu Oct 23 17:03:47 2025 - received message 0 from emperor
+2025-10-23 17:03:47 SIGINT/SIGTERM received...killing workers...
+2025-10-23 17:03:48 worker 1 buried after 1 seconds
+2025-10-23 17:03:48 goodbye to uWSGI.
+2025-10-23 17:03:48 VACUUM: unix socket /var/sockets/blackrosess2.pythonanywhere.com/socket removed.
+2025-10-23 17:04:00 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:03:58 2025] ***
+2025-10-23 17:04:00 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:04:00 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:04:00 nodename: blue-liveweb3
+2025-10-23 17:04:00 machine: x86_64
+2025-10-23 17:04:00 clock source: unix
+2025-10-23 17:04:00 pcre jit disabled
+2025-10-23 17:04:00 detected number of CPU cores: 4
+2025-10-23 17:04:00 current working directory: /home/BlackRosesS2
+2025-10-23 17:04:00 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:04:00 *** dumping internal routing table ***
+2025-10-23 17:04:00 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:04:00 *** end of the internal routing table ***
+2025-10-23 17:04:00 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:04:00 your processes number limit is 256
+2025-10-23 17:04:00 your memory page size is 4096 bytes
+2025-10-23 17:04:00 detected max file descriptor number: 123456
+2025-10-23 17:04:00 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:04:00 1516 entry found
+2025-10-23 17:04:00 lock engine: pthread robust mutexes
+2025-10-23 17:04:00 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:04:00 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 17:04:00 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:04:00 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:04:00 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:04:00 Python main interpreter initialized at 0x723b7ffe5ab0
+2025-10-23 17:04:00 python threads support enabled
+2025-10-23 17:04:00 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:04:00 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:04:00 setting request body buffering size to 65536 bytes
+2025-10-23 17:04:00 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:04:00 *** Operational MODE: single process ***
+2025-10-23 17:04:00 initialized 38 metrics
+2025-10-23 17:04:00 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x723b7ffe5ab0 pid: 1 (default app)
+2025-10-23 17:04:00 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:04:00 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 17:04:00 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 17:04:00 metrics collector thread started
+2025-10-23 17:04:00 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:04:02 announcing my loyalty to the Emperor...
+2025-10-23 17:04:26 Thu Oct 23 17:04:26 2025 - *** /var/www/blackrosess2_pythonanywhere_com_wsgi.py has been touched... grace them all !!! ***
+2025-10-23 17:04:26 ...gracefully killing workers...
+2025-10-23 17:04:26 Gracefully killing worker 1 (pid: 2)...
+2025-10-23 17:04:29 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:04:27 2025] ***
+2025-10-23 17:04:29 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:04:29 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:04:29 nodename: blue-liveweb3
+2025-10-23 17:04:29 machine: x86_64
+2025-10-23 17:04:29 clock source: unix
+2025-10-23 17:04:29 pcre jit disabled
+2025-10-23 17:04:29 detected number of CPU cores: 4
+2025-10-23 17:04:29 current working directory: /home/BlackRosesS2
+2025-10-23 17:04:29 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:04:29 *** dumping internal routing table ***
+2025-10-23 17:04:29 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:04:29 *** end of the internal routing table ***
+2025-10-23 17:04:29 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:04:29 your processes number limit is 256
+2025-10-23 17:04:29 your memory page size is 4096 bytes
+2025-10-23 17:04:29 detected max file descriptor number: 123456
+2025-10-23 17:04:29 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:04:29 1516 entry found
+2025-10-23 17:04:29 lock engine: pthread robust mutexes
+2025-10-23 17:04:29 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:04:29 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 8
+2025-10-23 17:04:29 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:04:29 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:04:29 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:04:29 Python main interpreter initialized at 0x7b7b0aa94ab0
+2025-10-23 17:04:29 python threads support enabled
+2025-10-23 17:04:29 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:04:29 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:04:29 setting request body buffering size to 65536 bytes
+2025-10-23 17:04:29 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:04:29 *** Operational MODE: single process ***
+2025-10-23 17:04:29 initialized 38 metrics
+2025-10-23 17:04:29 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x7b7b0aa94ab0 pid: 1 (default app)
+2025-10-23 17:04:29 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:04:29 spawned uWSGI master process (pid: 1)
+2025-10-23 17:04:29 spawned uWSGI worker 1 (pid: 7, cores: 1)
+2025-10-23 17:04:29 metrics collector thread started
+2025-10-23 17:04:29 unable to stat() /etc/uwsgi/blackrosess2.pythonanywhere.com.ini, events will be triggered as soon as the file is created
+2025-10-23 17:04:29 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:04:44 Thu Oct 23 17:04:44 2025 - *** /etc/uwsgi/blackrosess2.pythonanywhere.com.ini has been touched... grace them all !!! ***
+2025-10-23 17:04:44 ...gracefully killing workers...
+2025-10-23 17:04:44 Gracefully killing worker 1 (pid: 7)...
+2025-10-23 17:04:46 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:04:45 2025] ***
+2025-10-23 17:04:46 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:04:46 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:04:46 nodename: blue-liveweb3
+2025-10-23 17:04:46 machine: x86_64
+2025-10-23 17:04:46 clock source: unix
+2025-10-23 17:04:46 pcre jit disabled
+2025-10-23 17:04:46 detected number of CPU cores: 4
+2025-10-23 17:04:46 current working directory: /home/BlackRosesS2
+2025-10-23 17:04:46 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:04:46 *** dumping internal routing table ***
+2025-10-23 17:04:46 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:04:46 *** end of the internal routing table ***
+2025-10-23 17:04:46 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:04:46 your processes number limit is 256
+2025-10-23 17:04:46 your memory page size is 4096 bytes
+2025-10-23 17:04:46 detected max file descriptor number: 123456
+2025-10-23 17:04:46 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:04:46 1516 entry found
+2025-10-23 17:04:46 lock engine: pthread robust mutexes
+2025-10-23 17:04:46 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:04:46 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 7
+2025-10-23 17:04:46 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:04:46 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:04:46 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:04:46 Python main interpreter initialized at 0x7ccdb3254ab0
+2025-10-23 17:04:46 python threads support enabled
+2025-10-23 17:04:46 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:04:46 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:04:46 setting request body buffering size to 65536 bytes
+2025-10-23 17:04:46 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:04:46 *** Operational MODE: single process ***
+2025-10-23 17:04:46 initialized 38 metrics
+2025-10-23 17:04:46 WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7ccdb3254ab0 pid: 1 (default app)
+2025-10-23 17:04:46 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:04:46 spawned uWSGI master process (pid: 1)
+2025-10-23 17:04:46 spawned uWSGI worker 1 (pid: 12, cores: 1)
+2025-10-23 17:04:46 metrics collector thread started
+2025-10-23 17:04:46 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:05:12 *** Starting uWSGI 2.0.28 (64bit) on [Thu Oct 23 17:05:10 2025] ***
+2025-10-23 17:05:12 compiled with version: 11.4.0 on 16 January 2025 20:41:13
+2025-10-23 17:05:12 os: Linux-6.8.0-1029-aws #31~22.04.1-Ubuntu SMP Thu Apr 24 21:16:18 UTC 2025
+2025-10-23 17:05:12 nodename: blue-liveweb3
+2025-10-23 17:05:12 machine: x86_64
+2025-10-23 17:05:12 clock source: unix
+2025-10-23 17:05:12 pcre jit disabled
+2025-10-23 17:05:12 detected number of CPU cores: 4
+2025-10-23 17:05:12 current working directory: /home/BlackRosesS2
+2025-10-23 17:05:12 detected binary path: /usr/local/bin/uwsgi
+2025-10-23 17:05:12 *** dumping internal routing table ***
+2025-10-23 17:05:12 [rule: 0] subject: path_info regexp: \.svgz$ action: addheader:Content-Encoding:gzip
+2025-10-23 17:05:12 *** end of the internal routing table ***
+2025-10-23 17:05:12 chdir() to /home/BlackRosesS2/bookDelivery
+2025-10-23 17:05:12 your processes number limit is 256
+2025-10-23 17:05:12 your memory page size is 4096 bytes
+2025-10-23 17:05:12 detected max file descriptor number: 123456
+2025-10-23 17:05:12 building mime-types dictionary from file /etc/mime.types...
+2025-10-23 17:05:12 1516 entry found
+2025-10-23 17:05:12 lock engine: pthread robust mutexes
+2025-10-23 17:05:12 thunder lock: disabled (you can enable it with --thunder-lock)
+2025-10-23 17:05:12 uwsgi socket 0 bound to UNIX address /var/sockets/blackrosess2.pythonanywhere.com/socket fd 3
+2025-10-23 17:05:12 Python version: 3.13.1 (main, Jan 16 2025, 13:50:41) [GCC 11.4.0]
+2025-10-23 17:05:12 PEP 405 virtualenv detected: /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:05:12 Set PythonHome to /home/BlackRosesS2/bookDelivery/env
+2025-10-23 17:05:12 Python main interpreter initialized at 0x7a8556212ab0
+2025-10-23 17:05:12 python threads support enabled
+2025-10-23 17:05:12 your server socket listen backlog is limited to 100 connections
+2025-10-23 17:05:12 your mercy for graceful operations on workers is 60 seconds
+2025-10-23 17:05:12 setting request body buffering size to 65536 bytes
+2025-10-23 17:05:12 mapped 334256 bytes (326 KB) for 1 cores
+2025-10-23 17:05:12 *** Operational MODE: single process ***
+2025-10-23 17:05:12 initialized 38 metrics
+2025-10-23 17:05:12 WSGI app 0 (mountpoint='') ready in 2 seconds on interpreter 0x7a8556212ab0 pid: 1 (default app)
+2025-10-23 17:05:12 *** uWSGI is running in multiple interpreter mode ***
+2025-10-23 17:05:12 gracefully (RE)spawned uWSGI master process (pid: 1)
+2025-10-23 17:05:12 spawned uWSGI worker 1 (pid: 2, cores: 1)
+2025-10-23 17:05:12 metrics collector thread started
+2025-10-23 17:05:12 spawned 2 offload threads for uWSGI worker 1
+2025-10-23 17:05:13 announcing my loyalty to the Emperor...
